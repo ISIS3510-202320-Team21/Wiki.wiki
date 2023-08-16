@@ -18,6 +18,3 @@
    - [MS4]()
 2. Sprint 2
 
-
-3. Formateo de Texto
-
