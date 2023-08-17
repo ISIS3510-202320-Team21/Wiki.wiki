@@ -4,12 +4,12 @@
 -
 -
 -
--
+- Juan Sebastián Hoyos - js.hoyosm@uniandes.edu.co
 - Brian Manuel Rivera Hernández - b.riverah@uniandes.edu.co
 
 ## Problems
 
--
+- Busqueda de tutores
 -
 -
 -
