@@ -9,7 +9,7 @@
 
 ## Problems
 
-- Look up for instructors
+- Find tutors for our classes
 -
 -
 -
