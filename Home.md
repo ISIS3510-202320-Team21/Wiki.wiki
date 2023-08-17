@@ -5,7 +5,7 @@
 -
 -
 -
--
+- Brian Manuel Rivera Hernández - b.riverah@uniandes.edu.co
 
 ## Problems
 
