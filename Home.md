@@ -9,7 +9,7 @@
 
 ## Problems
 
-- Busqueda de tutores
+- Look up for instructors
 -
 -
 -
