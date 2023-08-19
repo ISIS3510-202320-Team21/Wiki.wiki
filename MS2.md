@@ -20,7 +20,7 @@ Colocar aquí el link
 
 ### Situation 1: Morning Rush at the University Parking Lot
 
-**What**: Every morning, students like the interviewee arrive at the university parking lot.
+**What**: Every morning, students like the interviewee arrive at the university parking lot.<br/>
 **How**: They arrive early to secure a parking spot, often hours before their classes start.<br/>
 **Why**: They want to ensure they find a parking spot, as later in the day, the lot becomes full and finding a spot becomes extremely difficult. This practice is driven by the fear of missing out on parking spaces and the need to attend classes on time.
 
