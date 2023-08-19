@@ -18,25 +18,25 @@ Colocar aquí el link
 
 ## Parking lot - Jesús Jiménez
 
-**Situation 1: Morning Rush at the University Parking Lot**
+### Situation 1: Morning Rush at the University Parking Lot**
 
 What: Every morning, students like the interviewee arrive at the university parking lot.
 How: They arrive early to secure a parking spot, often hours before their classes start.
 Why: They want to ensure they find a parking spot, as later in the day, the lot becomes full and finding a spot becomes extremely difficult. This practice is driven by the fear of missing out on parking spaces and the need to attend classes on time.
 
-**Situation 2: Frustration Due to Limited Parking Availability**
+### Situation 2: Frustration Due to Limited Parking Availability**
 
 What: The interviewee arrives at the university parking lot.
 How: If the parking lot is already full, they feel frustrated and stressed.
 Why: The lack of available parking spaces causes frustration because it disrupts their daily routine, makes them waste time searching for parking, and creates uncertainty about finding a space at all.
 
-**Situation 3: Reservations and Real-Time Information**
+### Situation 3: Reservations and Real-Time Information**
 
 What: The interviewee envisions a scenario with an app that provides real-time parking availability information.
 How: With the app, they could check in advance if their regular parking lot is full or if there are alternative options.
 Why: This would empower them to make informed decisions about when and where to park, potentially reducing stress and allowing them to plan their time better. The ability to reserve a parking space through the app could add convenience and certainty to their parking experience.
 
-**Situation 4: Considering Security and Safety**
+### Situation 4: Considering Security and Safety**
 
 What: The interviewee discusses the importance of safe and secure parking options.
 How: They prefer parking in approved, university-sanctioned parking lots to avoid the risk of theft or damage to their vehicle.
