@@ -3,7 +3,7 @@
 -
 -
 -
--
+- Jesús Jiménez - j.jimenez21@uniandes.edu.co
 - Juan Sebastián Hoyos - js.hoyosm@uniandes.edu.co
 - Brian Manuel Rivera Hernández - b.riverah@uniandes.edu.co
 
