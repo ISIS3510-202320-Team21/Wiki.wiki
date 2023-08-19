@@ -7,7 +7,7 @@
 - [Find tutors - Brian Rivera](https://drive.google.com/file/d/1ATkP3J1Fwt2oCvzRgN2stldoXlCzXWo0/view?usp=sharing)
 - Find tutors
 - [Parking lot - Jesús Jiménez](https://drive.google.com/file/d/1n7um2wHKJ8E0JAn1EhmZevkGxPSlbBwt/view?usp=sharing)
-- [Finding people for sports: Diego Tovar](Sports1)
+- [Finding people for sports: Diego Tovar](https://uniandes-my.sharepoint.com/:u:/r/personal/da_tovar10_uniandes_edu_co/Documents/Moviles/Entrevistas/Entrevista-JoseLopez.mp3?csf=1&web=1&e=0V1zen)
 - 
 - 
 # Interview Summary
