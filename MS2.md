@@ -12,6 +12,11 @@
 - 
 # Interview Summary
 Colocar aquí el link
+
+# Interviews structures
+- [Sports - Alejandro Tovar](Interview-Structure-Tovar)
+
+
 # Situations - "What", "How", "Why" methodology
 ## Find tutors - Brian Rivera
 
