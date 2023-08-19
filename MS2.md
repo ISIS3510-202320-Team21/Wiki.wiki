@@ -6,7 +6,7 @@
 # Interviews audio files
 - [Find tutors - Brian Rivera](https://drive.google.com/file/d/1ATkP3J1Fwt2oCvzRgN2stldoXlCzXWo0/view?usp=sharing)
 - Find tutors
-- 
+- Difficulties finding people to practice sport: People usually struggle finding partners for practicing sports at the University.
 - 
 - 
 - 
