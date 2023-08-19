@@ -12,4 +12,6 @@
 - 
 # Interview Summary
 Colocar aquí el link
+# Situations - "What", "How", "Why" methodology
+
 
