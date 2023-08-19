@@ -1,5 +1,5 @@
 # Problems
-- Find tutors
+- Find tutors: To understand the process of seeking tutors by university students facing difficulties in specific subjects, and to gather insights on their needs and willingness to use a tutoring app.
 -
 -
 -
