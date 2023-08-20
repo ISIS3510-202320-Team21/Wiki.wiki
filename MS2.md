@@ -17,11 +17,12 @@
 
 # Interview structures
 - [Sports - Alejandro Tovar](Sports1‐Structure)
+- [Sports - Javier Ramirez](Sports2‐Structure)
 - [Find tutors - Brian Rivera](FindTutors1‐Structure)
 - [Find tutors - Juan Sebastian Hoyos](https://github.com/ISIS3510-202320-Team21/Wiki/wiki/Find-tutors-structure-Juan-S.-Hoyos)
 - [Parking lot - Jesús Jiménez](ParkingLot1‐Structure)
 - [Parking lot - Juan Ricardo Diaz](ParkingLot2‐Structure)
-- [Sports - Javier Ramirez](Sports2‐Structure)
+
 
 
 # Situations - "What", "How", "Why" methodology
