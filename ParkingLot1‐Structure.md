@@ -1,5 +1,4 @@
-Jesús Jiménez
-Parking lot
+Jesús Jiménez - Parking lot
 
 # Interview Structure
 
