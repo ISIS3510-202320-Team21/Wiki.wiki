@@ -9,9 +9,9 @@
 - [Interview summary - Juan Sebastian Hoyos](https://uniandes-my.sharepoint.com/:w:/g/personal/js_hoyosm_uniandes_edu_co/EWxOh5oby_9FtbfEdOopNo0BRJV42DgJIdysXJUDoXS_SQ?e=qzbZRI)
 - [Parking lot / Audio - Jesús Jiménez](https://drive.google.com/file/d/1n7um2wHKJ8E0JAn1EhmZevkGxPSlbBwt/view?usp=sharing)
 - [Parking lot / Transcript - Jesús Jiménez](https://docs.google.com/document/d/11k9pRRpgkcrB3JSCJUSj2ta654HZTayD/edit?usp=sharing&ouid=101690245063736820441&rtpof=true&sd=true)
-- [Finding people for sports: Alejandro Tovar](https://uniandes-my.sharepoint.com/:u:/g/personal/da_tovar10_uniandes_edu_co/EWsALTQrGBxFtQtggOfqqKsBq3FuDKcRo4zreMP8eez00g?e=3fopP2)
+- [Finding people for sports - Alejandro Tovar](https://uniandes-my.sharepoint.com/:u:/g/personal/da_tovar10_uniandes_edu_co/EWsALTQrGBxFtQtggOfqqKsBq3FuDKcRo4zreMP8eez00g?e=3fopP2)
 
-- [Sports - Javier](https://uniandes-my.sharepoint.com/:v:/g/personal/da_tovar10_uniandes_edu_co/Ed8YIz6Gcn5Cr1gcxeQsUHMBlU4szjvT3JRCcTuHVjpIeQ?e=28tsgc)
+- [Finding people for sports - Javier](https://uniandes-my.sharepoint.com/:v:/g/personal/da_tovar10_uniandes_edu_co/Ed8YIz6Gcn5Cr1gcxeQsUHMBlU4szjvT3JRCcTuHVjpIeQ?e=28tsgc)
 # Interview Summary
 - 
 
