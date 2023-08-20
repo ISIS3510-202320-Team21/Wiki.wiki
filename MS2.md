@@ -11,7 +11,7 @@
 - 
 - 
 # Interview Summary
-- [Summary - Juan Sebastian Hoyos](https://uniandes-my.sharepoint.com/:w:/g/personal/js_hoyosm_uniandes_edu_co/EWxOh5oby_9FtbfEdOopNo0BRJV42DgJIdysXJUDoXS_SQ?e=qzbZRI)
+- 
 
 # Interviews structures
 - [Sports - Alejandro Tovar](https://uniandes-my.sharepoint.com/:w:/g/personal/da_tovar10_uniandes_edu_co/ETZFxMqga-hIqhbGGbW5o0MBxUV-bdlTgqEAwVDJv5E1XQ?e=h4UrA0)
