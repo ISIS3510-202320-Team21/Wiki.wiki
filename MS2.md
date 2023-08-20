@@ -65,6 +65,9 @@
 <img width="3409" alt="SportsJourneyMap" src="https://github.com/ISIS3510-202320-Team21/Wiki/assets/78223088/4cf6c01a-d9a8-4a76-857e-feefd6666c8f">
 
 # Brainstorming process
+
+We talked about the interviews and suggested ideas for the prototypes. We came to realize that our ideas sometimes were not perceived as useful as we thought them to be. Although we did have some positive interview for some of the ideas. Also, for the sports prototype we used information from the interviews for designing some features. For example, the concept of Vs in the Sports prototype came from the idea of using sport matches to motivate the navigation and features. 
+
 # Prototype video
 
 1. [Sports](https://youtu.be/qIpowQKsmII)
