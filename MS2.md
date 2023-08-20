@@ -96,3 +96,5 @@ Why: The person struggles with procrastination and finds that setting a timer an
 Who: An individual who recognizes their tendency to procrastinate and seeks to implement strategies for enhanced productivity.<br/>
 
 # Journey Maps
+# Brainstorming process
+# Prototype video
