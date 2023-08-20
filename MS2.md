@@ -18,7 +18,7 @@
 # Interviews structures
 - [Sports - Alejandro Tovar](Sports1‐Structure)
 - [Find tutors - Brian Rivera](FindTutors1‐Structure)
-- [Find tutors - Juan Sebastian Hoyos](https://uniandes-my.sharepoint.com/:w:/g/personal/js_hoyosm_uniandes_edu_co/EbCEUAjJPOBMjHudn9AA8_IBU2RMJ-ikSpyVZ5rQSbhi_g?e=D6hcn0)
+- [Find tutors - Juan Sebastian Hoyos](https://github.com/ISIS3510-202320-Team21/Wiki/wiki/Find-tutors-structure-Juan-S.-Hoyos)
 - [Parking lot - Jesús Jiménez](ParkingLot1‐Structure)
 
 
