@@ -97,5 +97,9 @@ Why: The person struggles with procrastination and finds that setting a timer an
 Who: An individual who recognizes their tendency to procrastinate and seeks to implement strategies for enhanced productivity.<br/>
 
 # Journey Maps
+
+<img width="3535" alt="TutorsJourneyMap" src="https://github.com/ISIS3510-202320-Team21/Wiki/assets/78223088/7703c3c1-9298-4c03-b8eb-f885b31ae257">
+<img width="3409" alt="SportsJourneyMap" src="https://github.com/ISIS3510-202320-Team21/Wiki/assets/78223088/4cf6c01a-d9a8-4a76-857e-feefd6666c8f">
+
 # Brainstorming process
 # Prototype video
