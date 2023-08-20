@@ -16,7 +16,7 @@
 - 
 
 # Interviews structures
-- [Sports - Alejandro Tovar](https://uniandes-my.sharepoint.com/:w:/g/personal/da_tovar10_uniandes_edu_co/ETZFxMqga-hIqhbGGbW5o0MBxUV-bdlTgqEAwVDJv5E1XQ?e=h4UrA0)
+- [Sports - Alejandro Tovar](Sports1‐Structure)
 - [Find tutors - Juan Sebastian Hoyos](https://uniandes-my.sharepoint.com/:w:/g/personal/js_hoyosm_uniandes_edu_co/EbCEUAjJPOBMjHudn9AA8_IBU2RMJ-ikSpyVZ5rQSbhi_g?e=D6hcn0)
 - [Parking lot - Jesús Jiménez](https://docs.google.com/document/d/1WbvqXP2Fqv9a_P0xaImRPm2JpLG0mkR2/edit?usp=sharing&ouid=101690245063736820441&rtpof=true&sd=true)
 
