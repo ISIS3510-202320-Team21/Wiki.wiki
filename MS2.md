@@ -7,14 +7,14 @@
 - [Find tutors - Brian Rivera](https://drive.google.com/file/d/1ATkP3J1Fwt2oCvzRgN2stldoXlCzXWo0/view?usp=sharing)
 - [Find tutors - Juan Sebastian Hoyos](https://drive.google.com/file/d/1lVfI-3p3WFtxFm0xUn8T2b6goYRTsXpm/view?usp=sharing)
 - [Parking lot - Jesús Jiménez](https://drive.google.com/file/d/1n7um2wHKJ8E0JAn1EhmZevkGxPSlbBwt/view?usp=sharing)
-- [Finding people for sports: Alejandro Tovar](https://uniandes-my.sharepoint.com/:w:/g/personal/da_tovar10_uniandes_edu_co/ETZFxMqga-hIqhbGGbW5o0MBxUV-bdlTgqEAwVDJv5E1XQ?e=h4UrA0)
+- [Finding people for sports: Alejandro Tovar](https://uniandes-my.sharepoint.com/:u:/g/personal/da_tovar10_uniandes_edu_co/EWsALTQrGBxFtQtggOfqqKsBq3FuDKcRo4zreMP8eez00g?e=3fopP2)
 - 
 - 
 # Interview Summary
 - [Summary - Juan Sebastian Hoyos](https://uniandes-my.sharepoint.com/:w:/g/personal/js_hoyosm_uniandes_edu_co/EWxOh5oby_9FtbfEdOopNo0BRJV42DgJIdysXJUDoXS_SQ?e=qzbZRI)
 
 # Interviews structures
-- [Sports - Alejandro Tovar](https://uniandes-my.sharepoint.com/:w:/r/personal/da_tovar10_uniandes_edu_co/Documents/Moviles/Entrevistas/Interview%20Structure.docx?d=wcac445366ba048e8aa16c619b5b9a343&csf=1&web=1&e=kOEhsU)
+- [Sports - Alejandro Tovar](https://uniandes-my.sharepoint.com/:w:/g/personal/da_tovar10_uniandes_edu_co/ETZFxMqga-hIqhbGGbW5o0MBxUV-bdlTgqEAwVDJv5E1XQ?e=h4UrA0)
 - [Find tutors - Juan Sebastian Hoyos](https://uniandes-my.sharepoint.com/:w:/g/personal/js_hoyosm_uniandes_edu_co/EbCEUAjJPOBMjHudn9AA8_IBU2RMJ-ikSpyVZ5rQSbhi_g?e=D6hcn0)
 - [Parking lot - Jesús Jiménez](https://docs.google.com/document/d/1WbvqXP2Fqv9a_P0xaImRPm2JpLG0mkR2/edit?usp=sharing&ouid=101690245063736820441&rtpof=true&sd=true)
 
