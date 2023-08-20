@@ -51,29 +51,12 @@
 
 ## Find tutors - Juan Sebastian Hoyos
 
-### Scenario 1: Preparing for a High-Stakes Presentation
-What: A student is sitting in a quiet corner of a coffee shop with a laptop, textbooks, and notes spread out in front of them.<br/>
-How: The student appears focused and engrossed in their materials, occasionally typing on their laptop and reviewing notes with a determined expression.<br/>
-Why: The student has an important presentation in a class, and they want to ensure they are thoroughly prepared. They know that their performance in this presentation will significantly impact their grade.<br/>
-Who: A diligent student who takes their academics seriously, aiming to excel in their presentation and course.<br/>
-
-### Scenario 2: Exploring New Learning Techniques
-What: A person is sitting on a comfortable couch with a tablet, headphones on, and an open textbook next to them.<br/>
-How: The person is listening to an audio lecture on the tablet while occasionally jotting down notes on paper. They appear engaged and nod along with the lecture.<br/>
-Why: The person is experimenting with auditory learning to complement their regular study routine. They believe that hearing the material will reinforce their understanding and memory retention.<br/>
-Who: A proactive learner who is open to trying new study methods and optimizing their learning experience.<br/>
-
-### Scenario 3: Preparing for a Group Study Session
-What: A group of friends are sitting around a table at a library, each with their textbooks and notes.<br/>
-How: They are engaged in animated discussions, explaining concepts to each other, sharing resources, and working through practice problems together.<br/>
-Why: The friends have an upcoming exam, and they find that studying together helps them clarify doubts, stay motivated, and learn from each other's perspectives.<br/>
-Who: A group of motivated students who believe that collaborative study sessions enhance their learning outcomes.<br/>
-
-### Scenario 4: Overcoming Procrastination with Accountability
-What: A person is sitting at a desk, laptop open, timer set, and a to-do list visible. <br/>
-How: The person is focused on a task, typing rapidly and frequently glancing at the timer. They occasionally pause to check off completed items on the list.<br/>
-Why: The person struggles with procrastination and finds that setting a timer and tracking tasks help them stay on track and motivated.<br/>
-Who: An individual who recognizes their tendency to procrastinate and seeks to implement strategies for enhanced productivity.<br/>
+| Situation | What?                                                                                                                    | How?                                                                                                                                                          | Why?                                                                                                                                                                                                     | Who?                                                                                                                      |
+| --------- | ------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| 1         | A student is sitting in a quiet corner of a coffee shop with a laptop, textbooks, and notes spread out in front of them. | The student appears focused and engrossed in their materials, occasionally typing on their laptop and reviewing notes with a determined expression.           | The student has an important presentation in a class, and they want to ensure they are thoroughly prepared. They know that their performance in this presentation will significantly impact their grade. | A diligent student who takes their academics seriously, aiming to excel in their presentation and course.                 |
+| 2         |  A person is sitting on a comfortable couch with a tablet, headphones on, and an open textbook next to them.             | The person is listening to an audio lecture on the tablet while occasionally jotting down notes on paper. They appear engaged and nod along with the lecture. | The person is experimenting with auditory learning to complement their regular study routine. They believe that hearing the material will reinforce their understanding and memory retention.            | A proactive learner who is open to trying new study methods and optimizing their learning experience.                     |
+| 3         | A group of friends are sitting around a table at a library, each with their textbooks and notes.                         | They are engaged in animated discussions, explaining concepts to each other, sharing resources, and working through practice problems together.               | The friends have an upcoming exam, and they find that studying together helps them clarify doubts, stay motivated, and learn from each other's perspectives.                                             | A group of motivated students who believe that collaborative study sessions enhance their learning outcomes.              |
+| 4         | A person is sitting at a desk, laptop open, timer set, and a to-do list visible.                                         | The person is focused on a task, typing rapidly and frequently glancing at the timer. They occasionally pause to check off completed items on the list.       | The person struggles with procrastination and finds that setting a timer and tracking tasks help them stay on track and motivated.                                                                       | An individual who recognizes their tendency to procrastinate and seeks to implement strategies for enhanced productivity. |
 
 # Journey Maps
 
