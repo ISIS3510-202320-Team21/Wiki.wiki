@@ -7,13 +7,6 @@
 - Juan Sebastián Hoyos - js.hoyosm@uniandes.edu.co
 - Brian Manuel Rivera Hernández - b.riverah@uniandes.edu.co
 
-## Problems
-
-- Find tutors for our classes
-- Find where to park
--
--
-
 # Table of Content
 ## 0. [Contract]()
 ## 1. Sprint 1
