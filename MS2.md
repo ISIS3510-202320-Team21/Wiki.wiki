@@ -44,6 +44,15 @@
 | 3 | Going with people as a group to the sports center could improve the amount of times people go there.| People feel pressured by friends to go and practice sport together.| Because group dynamics compel individuals into action.| Students with friends that make use of the sport centre.|
 | 4 | People with competitive interests may prefer to practice sport with someone.| Creating pvp matches. | Because competition is used as an incentive for sports. | Students with friends that make use of the sport centre.|
 
+## Find people for sports - Javier
+
+| Situation                  | What?                                              | How?                                                        | Why?                                                               | Who?                                                             |
+|---------------------------|----------------------------------------------------|-------------------------------------------------------------|--------------------------------------------------------------------|------------------------------------------------------------------|
+| 1 | Institutional web pages for the sports center are not that fun to use.| Using a different solution.| Because it would motivate more the use of the sport center.| Students who use the sports center.|
+| 2 | Making friends through sports.| Attending sport activities with different people.| Because it’s an exciting way to make friends.| Students with friends that make use of the sport centre.|
+| 3 | A matchmaking system for practicing sports.| Using a mobile app.| Because current solutions are not very functional.| Students with friends that make use of the sport centre.|
+| 4 | Is difficult to find someone different from friends to practice sport.| Asking people not in your friend group. | Because some sports are team sports.| Students with friends that make use of the sport centre.|
+
 
 ## Parking lot - Jesús Jiménez
 
