@@ -27,7 +27,14 @@ Colocar aquí el link
 | 3 |Students feels that the course content may be somewhat outdated, and those currently enrolled in the course are the best equipped to provide assistance|Public universities have problems with their pensums, specifically |There is no enough public budget to education in Colombia and normally corruption hinders the updating of pensums.|Public university students like Diego are mostly affected. Because of mostly of them doesn't have enough resources.|
 | 4 | When faced with a challenging exam, students often form study groups to exchange notes and enhance their chances of passing. | Some teachers fail to provide adequate study resources, necessitating student collaboration to improve their chances of success. | Difficulty of subjects often aligns with teachers who struggle to effectively explain topic matters. | Students find themselves grappling with comprehending material presented by certain teachers. |
 
+## Find people for sports - Alejandro Tovar
 
+| Situation                  | What?                                              | How?                                                        | Why?                                                               | Who?                                                             |
+|---------------------------|----------------------------------------------------|-------------------------------------------------------------|--------------------------------------------------------------------|------------------------------------------------------------------|
+| 1 | Jose usually goes to dancing class in la Caneca.| He attends the campus at the hour of class.| Because he enjoys it. | Jose finds himself in this situation. |
+| 2 | When taking salsa classes Jose made a friend.| Attending the salsa dancing class. | Because he liked the person he met.| Students with friends that make use of the sport centre.|
+| 3 | Going with people as a group to the sports center could improve the amount of times people go there.| People feel pressured by friends to go and practice sport together.| Because group dynamics compel individuals into action.| Students with friends that make use of the sport centre.|
+| 4 | People with competitive interests may prefer to practice sport with someone.| Creating pvp matches. | Because competition is used as an incentive for sports. | Students with friends that make use of the sport centre.|
 
 
 ## Parking lot - Jesús Jiménez
