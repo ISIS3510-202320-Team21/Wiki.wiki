@@ -15,7 +15,7 @@
 # Interview Summary
 - 
 
-# Interviews structures
+# Interview structures
 - [Sports - Alejandro Tovar](Sports1‐Structure)
 - [Find tutors - Brian Rivera](FindTutors1‐Structure)
 - [Find tutors - Juan Sebastian Hoyos](https://github.com/ISIS3510-202320-Team21/Wiki/wiki/Find-tutors-structure-Juan-S.-Hoyos)
