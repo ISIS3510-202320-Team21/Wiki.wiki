@@ -1,7 +1,7 @@
 # Team 21
 
--
--
+- Juan Ricardo Diaz Motta - jr.diaz@uniandes.edu.co
+- Javier Andres Ramirez Silva - ja.ramirezs2@uniandes.edu.co
 - Diego Alejandro Tovar - da.tovar10@uniandes.edu.co
 - Jesús Jiménez - j.jimenez21@uniandes.edu.co
 - Juan Sebastián Hoyos - js.hoyosm@uniandes.edu.co
