@@ -80,16 +80,16 @@ Who: A diligent student who takes their academics seriously, aiming to excel in 
 What: A person is sitting on a comfortable couch with a tablet, headphones on, and an open textbook next to them.
 How: The person is listening to an audio lecture on the tablet while occasionally jotting down notes on paper. They appear engaged and nod along with the lecture.
 Why: The person is experimenting with auditory learning to complement their regular study routine. They believe that hearing the material will reinforce their understanding and memory retention.
-Who: A proactive learner who is open to trying new study methods and optimizing their learning experience.
+Who: A proactive learner who is open to trying new study methods and optimizing their learning experience.<br/>
 
 ### Scenario 3: Preparing for a Group Study Session
-What: A group of friends are sitting around a table at a library, each with their textbooks and notes.
-How: They are engaged in animated discussions, explaining concepts to each other, sharing resources, and working through practice problems together.
-Why: The friends have an upcoming exam, and they find that studying together helps them clarify doubts, stay motivated, and learn from each other's perspectives.
-Who: A group of motivated students who believe that collaborative study sessions enhance their learning outcomes.
+What: A group of friends are sitting around a table at a library, each with their textbooks and notes.<br/>
+How: They are engaged in animated discussions, explaining concepts to each other, sharing resources, and working through practice problems together.<br/>
+Why: The friends have an upcoming exam, and they find that studying together helps them clarify doubts, stay motivated, and learn from each other's perspectives.<br/>
+Who: A group of motivated students who believe that collaborative study sessions enhance their learning outcomes.<br/>
 
 ### Scenario 4: Overcoming Procrastination with Accountability
-What: A person is sitting at a desk, laptop open, timer set, and a to-do list visible.
-How: The person is focused on a task, typing rapidly and frequently glancing at the timer. They occasionally pause to check off completed items on the list.
-Why: The person struggles with procrastination and finds that setting a timer and tracking tasks help them stay on track and motivated.
-Who: An individual who recognizes their tendency to procrastinate and seeks to implement strategies for enhanced productivity.
+What: A person is sitting at a desk, laptop open, timer set, and a to-do list visible. <br/>
+How: The person is focused on a task, typing rapidly and frequently glancing at the timer. They occasionally pause to check off completed items on the list.<br/>
+Why: The person struggles with procrastination and finds that setting a timer and tracking tasks help them stay on track and motivated.<br/>
+Who: An individual who recognizes their tendency to procrastinate and seeks to implement strategies for enhanced productivity.<br/>
