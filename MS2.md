@@ -67,3 +67,29 @@
 **How**: They prefer parking in approved, university-sanctioned parking lots to avoid the risk of theft or damage to their vehicle.<br/>
 **Why**: The concern for the safety of their vehicle drives their choice of parking location. Having access to a system that guides them to secure and university-approved parking options would alleviate these safety-related concerns.<br/>
 **Who**: Los Andes students who rely on personal vehicles for commuting.
+
+## Find tutors - Juan Sebastian Hoyos
+
+### Scenario 1: Preparing for a High-Stakes Presentation
+What: A student is sitting in a quiet corner of a coffee shop with a laptop, textbooks, and notes spread out in front of them.
+How: The student appears focused and engrossed in their materials, occasionally typing on their laptop and reviewing notes with a determined expression.
+Why: The student has an important presentation in a class, and they want to ensure they are thoroughly prepared. They know that their performance in this presentation will significantly impact their grade.
+Who: A diligent student who takes their academics seriously, aiming to excel in their presentation and course.
+
+### Scenario 2: Exploring New Learning Techniques
+What: A person is sitting on a comfortable couch with a tablet, headphones on, and an open textbook next to them.
+How: The person is listening to an audio lecture on the tablet while occasionally jotting down notes on paper. They appear engaged and nod along with the lecture.
+Why: The person is experimenting with auditory learning to complement their regular study routine. They believe that hearing the material will reinforce their understanding and memory retention.
+Who: A proactive learner who is open to trying new study methods and optimizing their learning experience.
+
+### Scenario 3: Preparing for a Group Study Session
+What: A group of friends are sitting around a table at a library, each with their textbooks and notes.
+How: They are engaged in animated discussions, explaining concepts to each other, sharing resources, and working through practice problems together.
+Why: The friends have an upcoming exam, and they find that studying together helps them clarify doubts, stay motivated, and learn from each other's perspectives.
+Who: A group of motivated students who believe that collaborative study sessions enhance their learning outcomes.
+
+### Scenario 4: Overcoming Procrastination with Accountability
+What: A person is sitting at a desk, laptop open, timer set, and a to-do list visible.
+How: The person is focused on a task, typing rapidly and frequently glancing at the timer. They occasionally pause to check off completed items on the list.
+Why: The person struggles with procrastination and finds that setting a timer and tracking tasks help them stay on track and motivated.
+Who: An individual who recognizes their tendency to procrastinate and seeks to implement strategies for enhanced productivity.
