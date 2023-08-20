@@ -28,6 +28,16 @@ Colocar aquí el link
 | 4 | When faced with a challenging exam, students often form study groups to exchange notes and enhance their chances of passing. | Some teachers fail to provide adequate study resources, necessitating student collaboration to improve their chances of success. | Difficulty of subjects often aligns with teachers who struggle to effectively explain topic matters. | Students find themselves grappling with comprehending material presented by certain teachers. |
 
 
+## Find people for sports - Alejandro Tovar
+
+| Situation                  | What?                                              | How?                                                        | Why?                                                               | Who?                                                             |
+|---------------------------|----------------------------------------------------|-------------------------------------------------------------|--------------------------------------------------------------------|------------------------------------------------------------------|
+| 1 | 
+![image](https://github.com/ISIS3510-202320-Team21/Wiki/assets/11788147/5658a416-2c9a-4099-aa7f-822b332c0b7d)
+ | The interviewee states that individuals are typically fatigued after conquering a difficult course and lack the motivation to aid unfamiliar peers. | Difficulty of the subject, demanding instructors, limited resources, scarcity of course content, consistent requests for free assistance. | Diego encounters this scenario when supporting his friends, and he frequently feels drained when approached by unknown individuals solely seeking help. |
+| 2 | Self-study is regarded as a secure method for passing a subject. According to the interviewee, individuals have their own study approaches to ensure good grades or at least a pass. The interviewee's method involved self-study using books and class notes. | Certain professors in public universities are inaccessible after class, causing students to hesitate in asking questions to avoid potential humiliation. | Lack of professor availability, fear of embarrassment, avoiding post-class interaction. | Diego observed and experienced issues related to discourteous professors during his sixth semester. |
+| 3 |Students feels that the course content may be somewhat outdated, and those currently enrolled in the course are the best equipped to provide assistance|Public universities have problems with their pensums, specifically |There is no enough public budget to education in Colombia and normally corruption hinders the updating of pensums.|Public university students like Diego are mostly affected. Because of mostly of them doesn't have enough resources.|
+| 4 | When faced with a challenging exam, students often form study groups to exchange notes and enhance their chances of passing. | Some teachers fail to provide adequate study resources, necessitating student collaboration to improve their chances of success. | Difficulty of subjects often aligns with teachers who struggle to effectively explain topic matters. | Students find themselves grappling with comprehending material presented by certain teachers. |
 
 ## Parking lot - Jesús Jiménez
 
