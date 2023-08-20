@@ -94,3 +94,5 @@ What: A person is sitting at a desk, laptop open, timer set, and a to-do list vi
 How: The person is focused on a task, typing rapidly and frequently glancing at the timer. They occasionally pause to check off completed items on the list.<br/>
 Why: The person struggles with procrastination and finds that setting a timer and tracking tasks help them stay on track and motivated.<br/>
 Who: An individual who recognizes their tendency to procrastinate and seeks to implement strategies for enhanced productivity.<br/>
+
+# Journey Maps
