@@ -73,4 +73,4 @@ We talked about the interviews and suggested ideas for the prototypes. We came t
 
 # Prototype video
 
-1. [Sports](https://youtu.be/qIpowQKsmII)
+- [Sports](https://youtu.be/qIpowQKsmII)
