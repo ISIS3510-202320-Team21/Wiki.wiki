@@ -16,6 +16,7 @@
 # Interviews structures
 - [Sports - Alejandro Tovar](https://uniandes-my.sharepoint.com/:w:/r/personal/da_tovar10_uniandes_edu_co/Documents/Moviles/Entrevistas/Interview%20Structure.docx?d=wcac445366ba048e8aa16c619b5b9a343&csf=1&web=1&e=kOEhsU)
 - [Find tutors - Juan Sebastian Hoyos](https://uniandes-my.sharepoint.com/:w:/g/personal/js_hoyosm_uniandes_edu_co/EbCEUAjJPOBMjHudn9AA8_IBU2RMJ-ikSpyVZ5rQSbhi_g?e=D6hcn0)
+- [Parking lot - Jesús Jiménez](https://docs.google.com/document/d/1WbvqXP2Fqv9a_P0xaImRPm2JpLG0mkR2/edit?usp=sharing&ouid=101690245063736820441&rtpof=true&sd=true)
 
 
 # Situations - "What", "How", "Why" methodology
