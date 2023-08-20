@@ -1,4 +1,9 @@
-Hello! I'm Brian Rivera, and I'd like to learn more about your academic experiences to better understand how we can enhance support for students like you. Today, we'll discuss your encounters with challenging classes and the idea of using an app to find tutors. Before we begin, would you like to provide your consent to participate in this interview and share your experiences?
+# Structure - Find tutors
+Hello! I'm Brian Rivera, and I'd like to learn more about your academic experiences to better understand how we can enhance support for students like you.
+
+Today, we'll discuss your encounters with challenging classes and the idea of using an app to find tutors. 
+
+Before we begin, would you like to provide your consent to participate in this interview and share your experiences?
 
 **Demographic Questions:**
 1. What is your age?
