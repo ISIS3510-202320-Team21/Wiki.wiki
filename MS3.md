@@ -54,6 +54,8 @@ These functions range from posting upcoming sports events or tournaments, a matc
 ## Personas
 ![Untitled Diagram drawio](https://github.com/ISIS3510-202320-Team21/Wiki/assets/78188265/b2c52f74-d402-4f28-8e00-03de6f3adcc1)
 ![Untitled Diagram drawio (1)](https://github.com/ISIS3510-202320-Team21/Wiki/assets/78188265/2491f234-3297-404f-a684-5a963202874c)
+![Untitled Diagram drawio (2)](https://github.com/ISIS3510-202320-Team21/Wiki/assets/78188265/b02b4f02-6c10-49b2-8ed0-03eab33b0daf)
+
 
 
 
