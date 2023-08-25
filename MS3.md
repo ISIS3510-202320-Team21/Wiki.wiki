@@ -13,10 +13,6 @@ These functions range from posting upcoming sports events or tournaments, a matc
 ![Untitled_2023-08-25_01-38-17](https://github.com/ISIS3510-202320-Team21/Wiki/assets/78188265/fcc0fede-7ffc-4bb7-a402-f35f83186c35)
 ![Untitled_2023-08-25_01-54-18](https://github.com/ISIS3510-202320-Team21/Wiki/assets/78188265/d5acfb0a-8abc-4e5b-b30d-5651e952083f)
 ![Untitled_2023-08-25_03-29-21](https://github.com/ISIS3510-202320-Team21/Wiki/assets/78188265/a16cd4f0-a0ae-43fb-9ef8-ba85004541ef)
-
-
-
-
-
+![Untitled_2023-08-25_03-38-38](https://github.com/ISIS3510-202320-Team21/Wiki/assets/78188265/3e684a5d-b85c-4918-9158-fc9028ab7697)
 
 ## Personas
