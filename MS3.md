@@ -11,6 +11,8 @@ These functions range from posting upcoming sports events or tournaments, a matc
 ## Empathy maps
 ![Untitled_2023-08-25_01-05-07](https://github.com/ISIS3510-202320-Team21/Wiki/assets/78188265/3fa4213d-8cda-4d04-a194-822ed57da36f)
 ![Untitled_2023-08-25_01-38-17](https://github.com/ISIS3510-202320-Team21/Wiki/assets/78188265/fcc0fede-7ffc-4bb7-a402-f35f83186c35)
+![Untitled_2023-08-25_01-54-18](https://github.com/ISIS3510-202320-Team21/Wiki/assets/78188265/d5acfb0a-8abc-4e5b-b30d-5651e952083f)
+
 
 
 
