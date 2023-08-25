@@ -9,5 +9,8 @@ Our solution is aimed to be an app which is designed to address the challenge of
 These functions range from posting upcoming sports events or tournaments, a matchmaking feature to find opponents in the sport of your interest at your same level, a list of individuals who practice the sports you're interested in, and a chat to communicate with these individuals. </br>
 
 ## Empathy maps
+![Untitled_2023-08-25_01-05-07](https://github.com/ISIS3510-202320-Team21/Wiki/assets/78188265/a2a59e63-f13e-42cf-a6db-bcf48c3312f3)
+
+
 
 ## Personas
