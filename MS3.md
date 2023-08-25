@@ -2,6 +2,17 @@
 
 ## Brainstorming process 
 
+We decided to create a Menti survey to gather opinions regarding the selected problems. The question posed was: "Discuss possible solutions related to the problem you chose." The aim of this discussion was to identify which problems are more likely to have feasible solutions that can generate a positive impact on the individuals involved.
+
+### Sports Problem
+![Teacher Training Check-out _pages-to-jpg-0001](https://github.com/ISIS3510-202320-Team21/Wiki/assets/69652100/a687e3a5-7bca-4277-b2b2-faca4daea4ff)
+### Los Andes Parking App
+![Teacher Training Check-out _pages-to-jpg-0002](https://github.com/ISIS3510-202320-Team21/Wiki/assets/69652100/8fe76da6-f176-477d-910d-74c9065266ad)
+### Find Tutors
+![Teacher Training Check-out _pages-to-jpg-0003](https://github.com/ISIS3510-202320-Team21/Wiki/assets/69652100/6818022c-3bc2-4f24-a057-5f7b15378b62)
+
+After the ideas were presented, each team member shared their thoughts on the solutions. For instance, when discussing the parking problem, one member highlighted the potential of implementing a "Book Now" feature through a mobile app like Bookeau, which could enable users to reserve parking spaces in advance. Another team member pointed out that creating WhatsApp groups for each sports activity could facilitate easy coordination and gathering of participants for games, illustrating how existing tools could be utilized for solutions. This process greatly assisted us in discerning that certain problems might not be significant issues or that some solutions were previously unknown to us.
+
 ## Problem description and decisions
 
 **Why we chose Sports as our problem**
