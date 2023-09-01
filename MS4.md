@@ -1,5 +1,3 @@
-# MS4
-
 ## Problem and proposed solution 
 
 **Problem**: Students at Los Andes University face difficulties in finding sports partners, resulting in underutilization of the campus sports facilities. Many students struggle to find others interested in playing sports like volleyball or tennis, leading to missed opportunities for physical activity and community-building.
