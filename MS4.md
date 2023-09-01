@@ -7,13 +7,12 @@
 ## Problems-Alternatives-Solutions (PAS) Diagram
 
 1.
-**Problem**: Difficulty finding sports partners on campus.
-**Alternative**: Implement a sports activity scheduling platform.
-**Solution**: Develop a "Looking for Group" feature in the sports app.
+Problem: Difficulty finding sports partners on campus.
+Alternative: Implement a sports activity scheduling platform.
+Solution: Develop a "Looking for Group" feature in the sports app.
 
 
 2.
-
 Problem (P2): Underutilization of campus sports facilities.
 Alternative (A2): Promote community sports activities.
 Solution (S2): Encourage students to form sports groups through the app.
