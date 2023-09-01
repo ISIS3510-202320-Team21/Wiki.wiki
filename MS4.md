@@ -4,7 +4,7 @@
 
 **Solution**: The proposed solution aims to address this problem by implementing a "Looking for Group" or "Looking for partner" feature within a dedicated sports app. This feature will allow students to post their planned sports activities and find like-minded individuals to join them. It will be seamlessly integrated with the university's reservation systems to ensure effective scheduling. Additionally, the app will offer personalized exercise routines and fitness tips to promote a healthy lifestyle among students, making it a comprehensive tool for sports enthusiasts on campus.
 
-##Extra persona
+## Extra persona
 
 ## Problems-Alternatives-Solutions (PAS) Diagram
 
@@ -23,7 +23,7 @@
 | 11 | Potential safety concerns during sports activities | Students lack a structured mechanism for addressing safety concerns during sports activities | Include safety features and reporting mechanisms within the app to enhance user safety |
 | 12 | Absence of feedback mechanisms for improvement | Students lack effective channels for providing feedback on their sports experiences | Incorporate user feedback channels within the app for continuous enhancement and issue resolution |
 
-##Context Canvas
+## Context Canvas
 
 ## Business Questions
 
@@ -47,5 +47,5 @@
 ### Type 5 - Comprehensive Questions:
 * What insights can we gather from user data that would benefit both user experience and potential collaborations?
 
-##VD Map
+## VD Map
 
