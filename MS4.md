@@ -7,6 +7,7 @@
 ## Problems-Alternatives-Solutions (PAS) Diagram
 
 | Number                  | Problem                                              | Alternative                                                       | Solution                                                              |
+|---------------------------|----------------------------------------------------|-------------------------------------------------------------|--------------------------------------------------------------------|
 | 1 | Difficulty finding sports partners on campus | Implement a sports activity scheduling platform | Develop a "Looking for Group" feature in the sports app |
 
 1.
