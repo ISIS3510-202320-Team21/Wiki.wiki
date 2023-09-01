@@ -5,6 +5,8 @@
 **Solution**: The proposed solution aims to address this problem by implementing a "Looking for Group" or "Looking for partner" feature within a dedicated sports app. This feature will allow students to post their planned sports activities and find like-minded individuals to join them. It will be seamlessly integrated with the university's reservation systems to ensure effective scheduling. Additionally, the app will offer personalized exercise routines and fitness tips to promote a healthy lifestyle among students, making it a comprehensive tool for sports enthusiasts on campus.
 
 ## Extra persona
+![Diagrama sin título drawio](https://github.com/ISIS3510-202320-Team21/Wiki/assets/78188265/4203aa7c-cb68-43ff-8839-4fe69a30b1a7)
+
 
 ## Problems-Alternatives-Solutions (PAS) Diagram
 
