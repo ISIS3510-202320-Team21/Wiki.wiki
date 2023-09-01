@@ -8,7 +8,9 @@
 
 1.
 Problem: Difficulty finding sports partners on campus.
+
 Alternative: Implement a sports activity scheduling platform.
+
 Solution: Develop a "Looking for Group" feature in the sports app.
 
 
