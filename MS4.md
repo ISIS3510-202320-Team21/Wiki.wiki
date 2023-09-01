@@ -8,18 +8,18 @@
 
 |                  | Problem                                              | Alternative                                                       | Solution                                                              |
 |---------------------------|----------------------------------------------------|-------------------------------------------------------------|--------------------------------------------------------------------|
-| 1 | Difficulty finding sports partners on campus | Implement a sports activity scheduling platform | Develop a "Looking for Group" feature in the sports app |
-| 2 | Underutilization of campus sports facilities | Promote community sports activities | Encourage students to form sports groups through the app |
-| 3 | Limited social interactions among students due to sports | Foster a sense of community through sports | Facilitate social connections via the sports app |
-| 4 | Lack of motivation for regular physical activity | Provide fitness guidance and tips | Offer personalized exercise routines within the app |
-| 5 | Uneven distribution of sports enthusiasts | Create a platform for organizing sports events | Enable students to create and join sports events through the app |
-| 6 | Inefficient use of sports center resources | Optimize sports facility bookings | Integrate the app with university reservation systems |
-| 7 | Limited visibility of available sports activities | Increase awareness of sports opportunities | Promote sports events and activities via the app |
-| 8 | Difficulty in coordinating schedules for sports | Simplify scheduling and coordination | Enable easy scheduling and group formation |
-| 9 | Missed opportunities for physical fitness | Encourage regular participation in sports | Send reminders and incentives for sports activities |
-| 10 | Lack of a comprehensive sports community | Build a digital sports community | Establish a sports-focused social network within the app |
-| 11 | Potential safety concerns during sports activities | Implement safety guidelines and reporting | Include safety features and reporting mechanisms |
-| 12 | Absence of feedback mechanisms for improvement | Gather user feedback for enhancements | Incorporate user feedback channels within the app |
+| 1 | Difficulty finding sports partners on campus | Students rely on informal methods like asking friends or posting physical notices on bulletin boards to find sports partners | Develop a "Looking for Group" feature in the sports app for efficient partner matchmaking |
+| 2 | Underutilization of campus sports facilities | Students miss out on sports opportunities due to challenges in finding partners, resulting in sporadic facility use | Facilitate efficient sports group formation through the app to maximize facility utilization |
+| 3 | Limited social interactions among students due to sports | Students may not engage in sports due to a lack of social connections, missing out on the community aspect | Foster a sense of community by facilitating social connections via the sports app |
+| 4 | Lack of motivation for regular physical activity | Students may skip sports activities due to a lack of partners and motivation | Provide personalized exercise routines and fitness tips within the app to motivate regular participation |
+| 5 | Uneven distribution of sports enthusiasts | Students may struggle to find others interested in specific sports, limiting their options | Enable students to create and join sports events through the app for diverse sports opportunities |
+| 6 | Inefficient use of sports center resources | Students may face difficulties in accessing sports facilities, leading to underutilization | Integrate the app with university reservation systems for optimized facility bookings and resource utilization |
+| 7 | Limited visibility of available sports activities | Students might not be aware of all sports events and opportunities, missing out on participation | Promote sports events and activities effectively via the app for improved awareness |
+| 8 | Difficulty in coordinating schedules for sports | Students may miss sports opportunities due to scheduling challenges and conflicts | Simplify scheduling and group coordination within the app to resolve this issue |
+| 9 | Missed opportunities for physical fitness | Students may forgo sports activities due to a lack of available partners and motivation | Send reminders and incentives for sports activities through the app to keep students engaged |
+| 10 | Lack of a comprehensive sports community | Students may not have access to a digital sports community, limiting their networking | Establish a sports-focused social network within the app to build a comprehensive community |
+| 11 | Potential safety concerns during sports activities | Students may lack a structured mechanism for addressing safety concerns during sports activities | Include safety features and reporting mechanisms within the app to enhance user safety |
+| 12 | Absence of feedback mechanisms for improvement | Students may lack effective channels for providing feedback on their sports experiences | Incorporate user feedback channels within the app for continuous enhancement and issue resolution |
 
 ## Business Questions
 
