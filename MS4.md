@@ -27,6 +27,8 @@
 
 ## Context Canvas
 
+![ContextCanvas](https://github.com/ISIS3510-202320-Team21/Wiki/assets/11788147/65899bd3-cb3e-4777-8859-ba6820df5e5a)
+
 ## Business Questions
 
 ### Type 1 - App's Telemetry:
