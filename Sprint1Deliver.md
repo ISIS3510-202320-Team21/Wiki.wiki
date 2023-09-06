@@ -9,3 +9,5 @@
 # 5. Empathy Maps
 
 # 6. Business Questions
+
+# 7. VD Map
