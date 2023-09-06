@@ -11,3 +11,7 @@
 # 6. Business Questions
 
 # 7. VD Map
+
+# 8. Functional Scenarios
+
+# 9. Quality Scenarios
