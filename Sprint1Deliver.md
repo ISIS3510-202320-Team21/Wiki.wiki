@@ -7,3 +7,5 @@
 # 4. Personas
 
 # 5. Empathy Maps
+
+# 6. Business Questions
