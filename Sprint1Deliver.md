@@ -5,3 +5,5 @@
 # 3. Context Canvas
 
 # 4. Personas
+
+# 5. Empathy Maps
