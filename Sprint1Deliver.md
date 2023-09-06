@@ -17,3 +17,8 @@
 # 9. Quality Scenarios
 
 # 10. Ethics Video
+
+Ethics to be reviewed: 
+- Handling of personal information.
+- App's culture should reflect the Universitie's culture values. (Healthy Competition, self care, healthy social interaction in communication).
+ 
