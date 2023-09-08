@@ -1,7 +1,19 @@
 # 1. Problem - Solution - Revenue Model - Value Proposition
 
 # 2. PASs
-
+|  | Problem | Alternative | Solution |
+| 1 | Difficulty finding sports partners on campus | Students rely on informal methods like asking friends or posting physical notices on bulletin boards to find sports partners | Develop a "Looking for Group" feature in the sports app for efficient partner matchmaking |
+| 2 | Underutilization of campus sports facilities | Students miss out on sports opportunities due to challenges in finding partners, resulting in sporadic facility use | Facilitate efficient sports group formation through the app to maximize facility utilization |
+| 3 | Limited social interactions among students due to sports | Students do not engage in sports due to a lack of social connections, missing out on the community aspect | Foster a sense of community by facilitating social connections via the sports app |
+| 4 | Lack of motivation for regular physical activity | Students skip sports activities due to a lack of partners and motivation | Provide personalized exercise routines and fitness tips within the app to motivate regular participation |
+| 5 | Uneven distribution of sports enthusiasts | Students struggle to find others interested in specific sports, limiting their options | Enable students to create and join sports events through the app for diverse sports opportunities |
+| 6 | Inefficient use of sports center resources | Students face difficulties in accessing sports facilities, leading to underutilization | Integrate the app with university reservation systems for optimized facility bookings and resource utilization |
+| 7 | Limited visibility of available sports activities | Students are not aware of all sports events and opportunities, missing out on participation | Promote sports events and activities effectively via the app for improved awareness |
+| 8 | Difficulty in coordinating schedules for sports | Students miss sports opportunities due to scheduling challenges and conflicts | Simplify scheduling and group coordination within the app to resolve this issue |
+| 9 | Missed opportunities for physical fitness | Students forget sports activities due to a lack of available partners and motivation | Send reminders and incentives for sports activities through the app to keep students engaged |
+| 10 | Lack of a comprehensive sports community | Students do not have access to a digital sports community, limiting their networking | Establish a sports-focused social network within the app to build a comprehensive community |
+| 11 | Potential safety concerns during sports activities | Students lack a structured mechanism for addressing safety concerns during sports activities | Include safety features and reporting mechanisms within the app to enhance user safety |
+| 12 | Absence of feedback mechanisms for improvement | Students lack effective channels for providing feedback on their sports experiences | Incorporate user feedback channels within the app for continuous enhancement and issue resolution |
 # 3. Context Canvas
 
 # 4. Personas
