@@ -28,6 +28,8 @@ The app's revenue model is thoughtfully diversified, ensuring sustainability and
 
 
 # 3. Context Canvas
+![ContextCanvasV2](https://github.com/ISIS3510-202320-Team21/Wiki/assets/11788147/1a6b305e-786e-43ae-a58f-c679c2641532)
+
 
 # 4. Personas
 ## Analytics persona
