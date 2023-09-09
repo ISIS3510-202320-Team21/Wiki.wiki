@@ -89,3 +89,4 @@ Ethics component. At the end of each sprint, each team should deliver (in the te
 - Handling of personal information.
 - App's culture should reflect the Universitie's culture values. (Healthy Competition, self care, healthy social interaction in communication).
  
+[Video](https://youtu.be/RBVvYwFKaL0)
