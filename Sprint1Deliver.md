@@ -61,7 +61,7 @@ The app's revenue model is thoughtfully diversified, ensuring sustainability and
 * Which functionalities are being used the least? (This could help us identify which features need to be deleted or reimagined.)
 * Are there any existing features within the app that require updates or modifications to better serve users? (This could help us identify which features need redesigning.)
 * How can we improve the scheduling and reservation features to make them more user-friendly and efficient? (This could help us make the process easier for the user and increase bookings.)
-*Are there any features that a rival app has that ours doesn't? (Knowing this would make us more competitive in the sports app market.)
+* Are there any features that a rival app has that ours doesn't? (Knowing this would make us more competitive in the sports app market.)
 
 ### Type 4 - Benefits from Data:
 * Is there a most popular court in the city? (We can sell this information to sport-related brands so they know where their ads would be seen the most.)
