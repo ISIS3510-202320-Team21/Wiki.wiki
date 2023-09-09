@@ -79,6 +79,12 @@ The app's revenue model is thoughtfully diversified, ensuring sustainability and
 # 8. Functional Scenarios
 
 # 9. Quality Scenarios
+<img width="535" alt="Screen Shot 2023-09-08 at 11 02 11 PM" src="https://github.com/ISIS3510-202320-Team21/Wiki/assets/11788147/dd839d2f-84b6-44ca-9a94-4b6faf3265cb">
+<img width="535" alt="Screen Shot 2023-09-08 at 11 02 03 PM" src="https://github.com/ISIS3510-202320-Team21/Wiki/assets/11788147/f7ede408-1384-466a-8b52-7b288794448c">
+<img width="532" alt="Screen Shot 2023-09-08 at 11 01 48 PM" src="https://github.com/ISIS3510-202320-Team21/Wiki/assets/11788147/04b8fd4e-25f2-4c81-8068-f47679f0024f">
+<img width="532" alt="Screen Shot 2023-09-08 at 11 01 39 PM" src="https://github.com/ISIS3510-202320-Team21/Wiki/assets/11788147/81f1e1fa-8c5c-4756-a2ba-4207987a9dc7">
+
+
 
 # 10. Ethics Video
 
