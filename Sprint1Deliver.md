@@ -1,8 +1,6 @@
 # 1. Problem - Solution - Revenue Model - Value Proposition
 
-Los Andes University faces an ongoing challenge: students often struggle to find sports partners for activities such as volleyball or tennis, resulting in the underutilization of campus sports facilities. This not only deprives students of valuable physical activity but also hampers community-building within the student body. The absence of a dedicated platform for students to connect with fellow sports enthusiasts exacerbates this issue, making it difficult to organize games or matches on campus.
-
-
+Los Andes University and universities in general faces an ongoing challenge: students often struggle to find sports partners for activities such as volleyball or tennis, resulting in the underutilization of campus sports facilities. This not only deprives students of valuable physical activity but also hampers community-building within the student body. The absence of a dedicated platform for students to connect with fellow sports enthusiasts exacerbates this issue, making it difficult to organize games or matches on campus.
 
 To tackle this challenge head-on, a comprehensive sports app designed exclusively for Los Andes University students is proposed. This innovative app will introduce a transformative "Looking for Group" or "Looking for Partner" feature, empowering students to effortlessly post their planned sports activities and connect with like-minded individuals eager to participate. The solution's primary objective is to seamlessly integrate with the university's sports facility reservation systems, ensuring efficient scheduling and the optimal utilization of resources.
 
