@@ -38,6 +38,13 @@ The app's revenue model is thoughtfully diversified, ensuring sustainability and
 
 
 # 5. Empathy Maps
+![Untitled_2023-08-25_03-38-38](https://github.com/ISIS3510-202320-Team21/Wiki/assets/78188265/7c3b53a6-d8f8-466d-9dcc-33ea549da701)
+
+![Untitled_2023-08-25_03-29-21](https://github.com/ISIS3510-202320-Team21/Wiki/assets/78188265/fff67953-1d90-4a36-bdc2-2a47abd1f42b)
+
+![Untitled_2023-08-25_01-54-18](https://github.com/ISIS3510-202320-Team21/Wiki/assets/78188265/a1770dba-1984-4c49-950b-59e25123fbe1)
+
+![Untitled_2023-08-25_01-38-17](https://github.com/ISIS3510-202320-Team21/Wiki/assets/78188265/09be37ec-741e-4cc6-a6e7-e95852b5aab5)
 
 # 6. Business Questions
 ### Type 1 - App's Telemetry:
