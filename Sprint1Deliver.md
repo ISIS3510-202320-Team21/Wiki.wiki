@@ -28,6 +28,14 @@ The app's revenue model is thoughtfully diversified, ensuring sustainability and
 # 3. Context Canvas
 
 # 4. Personas
+## Analytics persona
+![Diagrama sin título drawio](https://github.com/ISIS3510-202320-Team21/Wiki/assets/78188265/33348a0d-c660-4622-a6c1-fcb008f55163)
+
+## Prospective personas
+![Untitled Diagram drawio (2)](https://github.com/ISIS3510-202320-Team21/Wiki/assets/78188265/9edda463-f196-40e1-ba2e-0b9b6425e799)
+![Untitled Diagram drawio (1)](https://github.com/ISIS3510-202320-Team21/Wiki/assets/78188265/a391c292-c014-4fae-b33d-1b7c15039676)
+![Untitled Diagram drawio](https://github.com/ISIS3510-202320-Team21/Wiki/assets/78188265/bc88dffe-bd55-4f39-a869-2223d57ee575)
+
 
 # 5. Empathy Maps
 
