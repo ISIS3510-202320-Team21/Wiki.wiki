@@ -78,12 +78,18 @@ The app's revenue model is thoughtfully diversified, ensuring sustainability and
 ![Diagrama sin título drawio](https://github.com/ISIS3510-202320-Team21/Wiki/assets/69652100/48822b7d-68b4-4341-9b13-fa65ce8286ac)
 
 # 8. Functional Scenarios
-* As a new user i would like to be able to create a detailed profile with my personal information, preferred sports and skill level (by clicking sign up button and filling a form).
-* As a registered user i would like to search for sport partners based on specific criteria, such as sport type, skill level and availability (by applying filters to a searching page).
-* As a user with a confirmed match i would like to be able to initiate a chat or send messages within the apps to discuss plans, coordinate schedules, and get to know each other (by clicking on a shortcut icon on the landing page).
-* As a user with previous matches i would like to have the ability to rate and leave reviews for sport partners (by browsing previous matches and filling a rate form).
-* As an active user i would like to be able to integrate my app events and sport partner meetings with my device calendar app (by accepting a banner provided by the app).
-* As a user i would like to be able to get notifications and alerts when i receive new messages, match suggestions and match reminders. (by a non-persistent notification in my mobile device)
+- As a new user i would like to be able to create a detailed profile with my personal information, preferred sports and skill level (by clicking sign up button and filling a form).
+- As a registered user i would like to search for sport partners based on specific criteria, such as sport type, skill level and availability (by applying filters to a searching page).
+- As a user with a confirmed match i would like to be able to initiate a chat or send messages within the apps to discuss plans, coordinate schedules, and get to know each other (by clicking on a shortcut icon on the landing page).
+- As a user with previous matches i would like to have the ability to rate and leave reviews for sport partners (by browsing previous matches and filling a rate form).
+- As an active user i would like to be able to integrate my app events and sport partner meetings with my device calendar app (by accepting a banner provided by the app).
+- As a user i would like to be able to get notifications and alerts when i receive new messages, match suggestions and match reminders. (by a non-persistent notification in my mobile device)
+- Alex, a data science student at Los Andes University, is interested in analyzing the sports activities and participation trends on campus. He uses the app to gather data for his analytics project.
+- Sarah, the Sports Facility Manager at Los Andes University, leverages the app's administrative features to efficiently manage sports facilities. She effortlessly approves reservation requests, monitors facility usage, and communicates important updates to students.
+- Mark, a Fitness Instructor at Los Andes University, maximizes its potential for fitness classes. He uses the app to create and promote fitness sessions tailored to students' needs, ensuring each class has the right number of participants.
+- Laura, the Sponsorship Manager for Los Andes University, explores opportunities to engage potential sponsors. She uses the app's data analytics to showcase the app's reach and user engagement to potential sponsors, highlighting the benefits of associating with the university's sports community.
+- Emily, the Community Engagement Coordinator at Los Andes University, utilizes the app's messaging and event coordination features to foster a sense of community among students.
+- Daniel, the Marketing Manager for Los Andes University, utilizes the app's promotional tools to enhance its visibility and user engagement. He strategically deploys targeted advertisements related to sports and fitness to attract users and sponsors.
 
 # 9. Quality Scenarios
 <img width="535" alt="Screen Shot 2023-09-08 at 11 02 11 PM" src="https://github.com/ISIS3510-202320-Team21/Wiki/assets/11788147/dd839d2f-84b6-44ca-9a94-4b6faf3265cb">
