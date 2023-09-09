@@ -2,6 +2,8 @@
 
 Los Andes University faces an ongoing challenge: students often struggle to find sports partners for activities such as volleyball or tennis, resulting in the underutilization of campus sports facilities. This not only deprives students of valuable physical activity but also hampers community-building within the student body. The absence of a dedicated platform for students to connect with fellow sports enthusiasts exacerbates this issue, making it difficult to organize games or matches on campus.
 
+
+
 To tackle this challenge head-on, a comprehensive sports app designed exclusively for Los Andes University students is proposed. This innovative app will introduce a transformative "Looking for Group" or "Looking for Partner" feature, empowering students to effortlessly post their planned sports activities and connect with like-minded individuals eager to participate. The solution's primary objective is to seamlessly integrate with the university's sports facility reservation systems, ensuring efficient scheduling and the optimal utilization of resources.
 
 Beyond its role in sports coordination, the app offers a holistic approach to enhancing students' lives. In addition to facilitating physical activity, it actively promotes a healthy lifestyle by providing personalized exercise routines and valuable fitness tips. This all-inclusive tool is poised to become an indispensable asset for sports enthusiasts on campus, bridging the gap between physical activity and community engagement.
@@ -73,7 +75,7 @@ The app's revenue model is thoughtfully diversified, ensuring sustainability and
 
 
 # 7. VD Map
-
+![Diagrama sin título drawio](https://github.com/ISIS3510-202320-Team21/Wiki/assets/69652100/48822b7d-68b4-4341-9b13-fa65ce8286ac)
 # 8. Functional Scenarios
 
 # 9. Quality Scenarios
