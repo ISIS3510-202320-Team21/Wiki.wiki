@@ -30,3 +30,9 @@
 - **Professional**: Reflecting the serious intent behind our platform, while still being welcoming.
 
 Incorporating Lato complements our mission to make sports engagement seamless and community-driven for Los Andes University students.
+
+### Overview of the app's views:
+
+In the following link you can access a video guide to the 12 views as well as a walkthrough of the app's interaction flow:
+
+https://youtu.be/B2hhkQq114c
