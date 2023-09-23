@@ -20,3 +20,13 @@
 - The **Black** and **Dark Green** could be used in the app's interface to represent the platform's seriousness and the sports facilities.
 - The **Dark Blue** and **Turquoise** could be standout colors for buttons or features that promote connecting students and organizing sports activities.
 - The **Light Gray** and **White** could be used as background colors or to separate sections, making the app visually appealing and easy to navigate.
+
+## Font choice: Lato
+**Lato** is a modern sans-serif typeface that embodies the spirit of our app:
+- **Friendly & Approachable**: Its warm character aligns with our goal of fostering community and connection among students.
+  
+- **Clear & Readable**: Ensuring students can effortlessly navigate the app and connect with sports partners.
+
+- **Professional**: Reflecting the serious intent behind our platform, while still being welcoming.
+
+Incorporating Lato complements our mission to make sports engagement seamless and community-driven for Los Andes University students.
