@@ -1,4 +1,4 @@
-# Value proposition, PAS's and Smart Features involvement into value generation
+# Value proposition, Context-Aware-Solution and Smart Features involvement into value generation
 
 Value proposition: Our innovative sports app, exclusively designed for Los Andes University students, addresses the ongoing challenge of finding sports partners on campus. With a "Looking for Group" feature, it effortlessly connects students for various sports activities, optimizing the use of sports facilities. Beyond coordination, the app promotes a healthy lifestyle with personalized exercise routines and fitness tips. Its diversified revenue model, including ads, subscriptions, partnerships, and sponsorships, ensures sustainability while enhancing sports engagement, community-building, and overall well-being for students. This comprehensive solution enriches campus life and strengthens the university community.
 
