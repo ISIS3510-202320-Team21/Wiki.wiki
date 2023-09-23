@@ -60,3 +60,7 @@ https://youtu.be/B2hhkQq114c
 In the following link you can access to the figma link
 
 https://www.figma.com/file/ESXORtjuevBmPb48hCZA8H/SportPal?type=design&node-id=0%3A1&mode=design&t=7nAUV2EhMnORGnJX-1
+
+# Teamwork
+
+We've initiated a project called Wiki where we documented our progress.
