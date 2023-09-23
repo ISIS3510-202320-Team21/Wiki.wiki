@@ -1,3 +1,35 @@
+# Value proposition, PAS's and Smart Features involvement into value generation
+
+Value proposition: Our innovative sports app, exclusively designed for Los Andes University students, addresses the ongoing challenge of finding sports partners on campus. With a "Looking for Group" feature, it effortlessly connects students for various sports activities, optimizing the use of sports facilities. Beyond coordination, the app promotes a healthy lifestyle with personalized exercise routines and fitness tips. Its diversified revenue model, including ads, subscriptions, partnerships, and sponsorships, ensures sustainability while enhancing sports engagement, community-building, and overall well-being for students. This comprehensive solution enriches campus life and strengthens the university community.
+
+Taking into account that context-aware features add value by tailoring the application to the user's current context and situation, while smart features add value by infusing intelligence, automation, and predictive capabilities into the application. Below are listed several CAS features and smart features and explained how they generate value to the business:
+
+Smart Features:  
+
+1. Efficient Partner Matching : It simplifies the process of finding sports partners, reducing the time and effort required. This feature fosters better engagement by connecting students efficiently, promoting sports participation and community-building.
+
+2. Personalized Exercise Routines: By providing personalized exercise routines and fitness tips, the app motivates students to engage in regular physical activity. This tailored approach enhances the overall sports experience and encourages healthier lifestyles.  
+
+3. Social Interaction Facilitation: Smart social features foster a sense of community among students by facilitating social connections. It promotes engagement, event organization, and relationships, thereby enhancing the overall campus experience.  
+
+4. Diverse Sports Opportunities: The feature enables students to create and join various sports events, offering a wide range of sports opportunities. This promotes engagement, ensures diversity, and adds value by expanding sports options. 
+
+5. Simplified Scheduling: Smart scheduling and coordination features make it easier for students to organize and participate in sports activities. It reduces scheduling conflicts, streamlines coordination, and ensures fewer missed opportunities.  
+
+6. Engagement Reminders: Sending reminders and incentives for sports activities keeps students engaged and motivated. It addresses the issue of motivation and encourages regular participation in physical fitness.
+
+7. Comprehensive Sports Community: The establishment of a sports-focused social network within the app creates a comprehensive community. It connects users, fosters a sense of belonging, and provides a platform for building a strong sports community.
+
+Context-Aware Features: 
+
+1. Optimized Facility Booking: This feature optimizes sports facility booking based on demand and usage patterns. It ensures efficient resource allocation, reducing underutilization and enhancing the availability of sports facilities.
+
+2. Improved Sports Event Awareness: Context-aware event promotion ensures that students are well-informed about sports activities. It takes into account individual preferences and behavior, increasing event attendance and overall engagement.
+
+3. Continuous Improvement: Continuous improvement based on user feedback is a context-aware approach. It tailors the app's features and functionality to user needs, enhancing its value over time and ensuring user satisfaction.
+
+The combination of these features can result in a highly user-centric and efficient application that offers a superior user experience and addresses specific user needs.
+
 # Color Palette
 
 ![final](https://github.com/ISIS3510-202320-Team21/Wiki/assets/69652100/5b39f6a3-4163-4c61-bd68-0f6d404f30a1)
@@ -49,18 +81,9 @@ Incorporating Lato complements our mission to make sports engagement seamless an
 
 ![image](https://github.com/ISIS3510-202320-Team21/Wiki/assets/69652100/fcb326f9-d796-4041-9df6-4d4e1b9937e1)
 
-## UI navigational patterns
-In our pursuit of an intuitive and user-centric design, we've embraced the Bottom Bar Menu for navigation. This choice is not just about aesthetics; it's about functionality and user experience. Located at the screen's base, this menu is easily accessible, making one-handed navigation on larger smartphones a breeze. Its persistent visibility ensures that users are always just a tap away from the app's primary sections. Among the icons we've integrated into this menu are the 'home' button, a universally recognized symbol that effortlessly guides users back to the main page. The 'fast forward' button, another inclusion, symbolizes the app's capability to swiftly match users with sports partners, streamlining their search process. Lastly, the 'profile' button offers users a direct pathway to their personal information, settings, and activity history. Each of these icons has been deliberately chosen, not just for their visual appeal, but for their ability to offer a clear, concise, and efficient navigational experience, underscoring our dedication to user satisfaction.
+
 ## Overview of the app's views:
 
 In the following link you can access a video guide to the 12 views as well as a walkthrough of the app's interaction flow:
 
 https://youtu.be/B2hhkQq114c
-
-In the following link you can access to the figma link
-
-https://www.figma.com/file/ESXORtjuevBmPb48hCZA8H/SportPal?type=design&node-id=0%3A1&mode=design&t=7nAUV2EhMnORGnJX-1
-
-# Teamwork
-
-We've initiated a project called Wiki where we documented our progress.
