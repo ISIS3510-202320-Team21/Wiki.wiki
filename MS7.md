@@ -33,7 +33,8 @@ Incorporating Lato complements our mission to make sports engagement seamless an
 
 ## Chosen Icons 
 
-1.
+1. Our iconography adopts a minimalist design, primarily utilizing black and white for fundamental features. On the homepage, for instance, we've chosen a house icon. This choice is rooted in the widespread practice of referring to the main page as "home." Such decisions are grounded in widely accepted design standards. Similarly, we've opted for a bell to symbolize notifications and a digital envelope or chat bubble for messages, as these are universally recognized symbols for their respective functions. For the matchmaking feature, we've employed a 'fast forward' icon, symbolizing the app's ability to quickly find a suitable sports partner.
+
 ![image](https://github.com/ISIS3510-202320-Team21/Wiki/assets/69652100/7f5adfe0-5f6f-4b39-ab9d-46bd6acc2dbe)
 
 ![image](https://github.com/ISIS3510-202320-Team21/Wiki/assets/69652100/2cc99116-c1f2-4017-8871-bee6c9852018)
@@ -42,7 +43,8 @@ Incorporating Lato complements our mission to make sports engagement seamless an
 
 ![image](https://github.com/ISIS3510-202320-Team21/Wiki/assets/69652100/fcd9d77f-60ce-4475-b006-79fba9ef1db8)
 
-2.
+2. Contrastingly, when it comes to representing various sports within the app, we've embraced a more vibrant and colorful palette. This decision stems from our desire to capture the exhilaration and joy of finding a match and engaging in one's favorite sport. Here, we momentarily deviate from our minimalist approach, opting instead for richer, more detailed icons. This blend of minimalism and vivid imagery serves to encapsulate the beauty of the sports experience.
+
 ![image](https://github.com/ISIS3510-202320-Team21/Wiki/assets/69652100/498e3354-bbdc-4ef5-b0ee-74257a26868a)
 
 ![image](https://github.com/ISIS3510-202320-Team21/Wiki/assets/69652100/fcb326f9-d796-4041-9df6-4d4e1b9937e1)
