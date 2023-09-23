@@ -31,6 +31,23 @@
 
 Incorporating Lato complements our mission to make sports engagement seamless and community-driven for Los Andes University students.
 
+## Chosen Icons 
+
+1.
+![image](https://github.com/ISIS3510-202320-Team21/Wiki/assets/69652100/7f5adfe0-5f6f-4b39-ab9d-46bd6acc2dbe)
+
+![image](https://github.com/ISIS3510-202320-Team21/Wiki/assets/69652100/2cc99116-c1f2-4017-8871-bee6c9852018)
+
+![image](https://github.com/ISIS3510-202320-Team21/Wiki/assets/69652100/3fb0b631-04c1-47a0-9392-4435248dd30c)
+
+![image](https://github.com/ISIS3510-202320-Team21/Wiki/assets/69652100/fcd9d77f-60ce-4475-b006-79fba9ef1db8)
+
+2.
+![image](https://github.com/ISIS3510-202320-Team21/Wiki/assets/69652100/498e3354-bbdc-4ef5-b0ee-74257a26868a)
+
+![image](https://github.com/ISIS3510-202320-Team21/Wiki/assets/69652100/fcb326f9-d796-4041-9df6-4d4e1b9937e1)
+
+
 ## Overview of the app's views:
 
 In the following link you can access a video guide to the 12 views as well as a walkthrough of the app's interaction flow:
