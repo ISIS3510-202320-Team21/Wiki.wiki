@@ -49,9 +49,14 @@ Incorporating Lato complements our mission to make sports engagement seamless an
 
 ![image](https://github.com/ISIS3510-202320-Team21/Wiki/assets/69652100/fcb326f9-d796-4041-9df6-4d4e1b9937e1)
 
-
+## UI navigational patterns
+In our pursuit of an intuitive and user-centric design, we've embraced the Bottom Bar Menu for navigation. This choice is not just about aesthetics; it's about functionality and user experience. Located at the screen's base, this menu is easily accessible, making one-handed navigation on larger smartphones a breeze. Its persistent visibility ensures that users are always just a tap away from the app's primary sections. Among the icons we've integrated into this menu are the 'home' button, a universally recognized symbol that effortlessly guides users back to the main page. The 'fast forward' button, another inclusion, symbolizes the app's capability to swiftly match users with sports partners, streamlining their search process. Lastly, the 'profile' button offers users a direct pathway to their personal information, settings, and activity history. Each of these icons has been deliberately chosen, not just for their visual appeal, but for their ability to offer a clear, concise, and efficient navigational experience, underscoring our dedication to user satisfaction.
 ## Overview of the app's views:
 
 In the following link you can access a video guide to the 12 views as well as a walkthrough of the app's interaction flow:
 
 https://youtu.be/B2hhkQq114c
+
+In the following link you can access to the figma link
+
+https://www.figma.com/file/ESXORtjuevBmPb48hCZA8H/SportPal?type=design&node-id=0%3A1&mode=design&t=7nAUV2EhMnORGnJX-1
