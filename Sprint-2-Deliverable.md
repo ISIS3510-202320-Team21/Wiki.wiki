@@ -29,7 +29,6 @@ We chose 4 specific patterns and styles for the backend, we have: MVC, RESTful a
 
 ### Flutter
 
-Flutter patterns
 In our application's architecture, we have organized it into four distinct layers, each with its unique responsibilities and connected in a sequential manner. At the topmost layer, we find the UI layer, which includes the presenter component responsible for handling user interactions and rendering the user interface. Directly beneath the UI layer lies the Logic layer, where we've adopted both the Dependency Injection and BLoC (Business Logic Component) patterns. Dependency Injection facilitates the management of dependencies throughout the application, while BLoCs manage the business logic and state of the app, acting as intermediaries between the UI and data layers.
 
 The Data layer, residing below the Logic layer, implements the Repository pattern. Repositories abstract the underlying data sources, such as databases and APIs, providing a unified interface for data access and modification. This separation of concerns ensures a clean and maintainable data handling process.
