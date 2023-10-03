@@ -27,10 +27,14 @@ We chose 4 specific patterns and styles for the backend, we have: MVC, RESTful a
 3. **Dependency Injection**: Dependency injection decouples components by injecting dependencies (e.g., database sessions) rather than hardcoding them. This promotes flexibility, testability, and reusability in the codebase, making it easier to manage and maintain.
 4. **Singleton Pattern**: The Singleton pattern ensures that the FastAPI application has a single instance, providing centralized control over HTTP request handling. This leads to resource efficiency, consistency, and streamlined management of shared resources, such as database connections, within "the" application.
 
-## Flutter
+### Flutter
 
 Flutter patterns
 
-## iOS
+### iOS
 
 iOS patterns
+
+## List of implemented features (IF)
+
+List all the features implemented in this sprint.
