@@ -8,6 +8,7 @@
 * Is there a most popular court in the city? (We can sell this information to sport-related brands or court owners so they know where their ads would be seen the most.)
 * Are there peak hours when the courts are more popular? (This would help us sell information to sports-related brands so they know the hours when sports are being played the most.)
 ## Analytics pipeline
+To build the analytics pipeline, data was first extracted from the database, originating from user interactions with the application. Subsequently, using FastAPI, the data ingestion and integration layer was implemented to store the data in a PostgreSQL database. For data computation and the necessary processing, both Python and Tableau were employed. Once the data has been processed, it is presented in a Tableau dashboard.
 ![WIDMY - Página 17](https://github.com/ISIS3510-202320-Team21/Wiki/assets/78188265/794bb2c5-aca7-4e95-9b56-b43e877a3c64)
 ![Agregar un subtítulo](https://github.com/ISIS3510-202320-Team21/Wiki/assets/78188265/61c2ef55-58f8-4ef6-b9c1-652b693e93d8)
 ### Presentation layer's result
