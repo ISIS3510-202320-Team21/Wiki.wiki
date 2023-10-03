@@ -38,6 +38,7 @@ Lastly, the Abstraction layer sits at the foundation, connecting the Data layer 
 ![WIDMY - Página 18 (1)](https://github.com/ISIS3510-202320-Team21/Wiki/assets/78188265/6021e491-f60a-46e6-b467-495c759c3b27)
 
 In this section of the code, dependency injection is used. On the Bloc side, they manage the injection of Blocs using that MultiBlocProvider.
+</br>
 ![BloC and injection ss](https://github.com/ISIS3510-202320-Team21/Wiki/assets/78188265/0008066c-a2be-4dce-8969-a267c246729d)
 
 
