@@ -12,6 +12,7 @@ To build the analytics pipeline, data was first extracted from the database, ori
 ![WIDMY - Página 17 (2)](https://github.com/ISIS3510-202320-Team21/Wiki/assets/78188265/3b4b07c5-6084-4e06-ab4e-da2bf2910480)
 ![Agregar un subtítulo](https://github.com/ISIS3510-202320-Team21/Wiki/assets/78188265/61c2ef55-58f8-4ef6-b9c1-652b693e93d8)
 ### Presentation layer's result
+In the presentation of the Analytics Dashboard, you can find graphical answers to the six business questions posed earlier. First, you can appreciate the popularity of sports, revealing which sports are the most popular. On the other hand, you can see the hours when most matches are played per court, as well as which courts are the most used so far and which courts are the most utilized by city. Finally, the dashboard allows you to observe the percentages of students by university and the dates of match creations.
 ![Dashboard analytics](https://github.com/ISIS3510-202320-Team21/Wiki/assets/78188265/f9983456-d254-42e4-93df-8dc412d25281)
 
 
