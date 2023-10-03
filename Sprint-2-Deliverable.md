@@ -10,6 +10,9 @@
 ## Analytics pipeline
 ![WIDMY - Página 17](https://github.com/ISIS3510-202320-Team21/Wiki/assets/78188265/794bb2c5-aca7-4e95-9b56-b43e877a3c64)
 ![Agregar un subtítulo](https://github.com/ISIS3510-202320-Team21/Wiki/assets/78188265/61c2ef55-58f8-4ef6-b9c1-652b693e93d8)
+### Presentation layer's result
+![Dashboard analytics](https://github.com/ISIS3510-202320-Team21/Wiki/assets/78188265/f9983456-d254-42e4-93df-8dc412d25281)
+
 
 ## Architectural design
 
