@@ -72,3 +72,4 @@ Using the camera sensor, the user will be able to take a photo and set it as the
 Using an API (external service) the app could tell the user if the weather is apt for going out and practicing sports outside. The feature will know the current location of the user (context aware).
 
 ## Ethics video
+[VIDEO](https://youtu.be/F3XnCL0Hoqw)
