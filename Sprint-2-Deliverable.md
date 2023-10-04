@@ -46,7 +46,18 @@ In this section of the code, dependency injection is used. On the Bloc side, the
 
 iOS patterns
 
+The Builder Pattern was used in the shared views so that both the Header and the Footer could be reused and tailored to each specific view.
+
+
 ## List of implemented features (IF)
+
+Login and Signup
+
+Creation of matches 
+
+Profile viewing
+
+Landing page
 
 ### Smart feature
 
