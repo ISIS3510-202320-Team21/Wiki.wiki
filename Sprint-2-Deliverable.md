@@ -67,4 +67,8 @@ We created a backend job to check users data and predict what sport they would l
 
 Using the camera sensor, the user will be able to take a photo and set it as their profile picture. This so other people can see it and be sure they are meeting with the right person.
 
+7. Show user's local weather
+
+Using an API (external service) the app could tell the user if the weather its apt for going out and practicing sports outside. The feature will know the current location of the user (context aware) 
+
 ## Ethics video
