@@ -51,14 +51,16 @@ The Builder Pattern was used in the shared views so that both the Header and the
 
 ## List of implemented features (IF)
 
-Login and Signup
+1. Login and Signup
 
-Creation of matches 
+2. Creation of matches 
 
-Profile viewing
+3. Profile viewing
 
-Landing page
+4. Landing page
 
-### Smart feature
+5. Smart feature
 
 We created a backend job to check users data and predict what sport they would likely be playing in the next few days. We created it using _SQLAlchemy_ to access the data and _schedule_ to create the jobs for the prediction analysis. We have two types of predictions: one based on the user likes and the other one on all the likes of the users of the platform. After that, we send a customized notification to the user with the prediction made with the app.
+
+## Ethics video
