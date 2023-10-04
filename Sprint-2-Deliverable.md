@@ -56,6 +56,9 @@ _ViewModel:_ Acts as an intermediary between the Model and the View. It processe
 
 The Model-View-ViewModel (MVVM) pattern offers significant advantages for Swift and iOS development. By enforcing a clear separation of concerns, MVVM enhances code maintainability and testability. ViewModels act as intermediaries, isolating UI logic from the user interface components, making it easy to unit test the business logic independently of the UI. This separation also allows for reusability of ViewModels across different parts of the application, reducing redundant code. MVVM's reactive nature aligns well with Swift's modern reactive programming frameworks like Combine, facilitating seamless handling of asynchronous events and data updates. Additionally, MVVM integrates seamlessly with SwiftUI, Apple's declarative UI framework, leveraging its powerful features like two-way data binding and enabling developers to build robust, responsive, and maintainable iOS applications.
 
+Use of pattern in application:
+<img width="256" alt="Captura de pantalla 2023-10-03 a la(s) 23 53 38" src="https://github.com/ISIS3510-202320-Team21/Wiki/assets/69881081/55825ec7-5469-4b13-8b92-37e46fac5b28">
+
 #### 2. **Composite pattern:**
 
 The Composite Pattern is a structural design pattern that allows you to compose objects into tree-like structures to represent part-whole hierarchies. It lets clients treat individual objects and compositions of objects uniformly. In essence, it enables you to work with both individual objects and compositions of objects in a consistent manner.
@@ -63,6 +66,9 @@ The Composite Pattern is a structural design pattern that allows you to compose 
 In the application context, the Composite Pattern was implemented when structuring the components of the iOS application. Specifically, the FooterView and HeaderView components were designed to conform to a common protocol named AppComponent. This protocol acts as the interface that both individual UI components (like headers and footers) and composite components (like complete views) adhere to. This structuring allows for the uniform treatment of individual components and compositions, following the principles of the Composite Pattern.
 
 By implementing the Composite Pattern, we ensured that both individual UI elements and entire views can be handled uniformly, promoting modularity, flexibility, and ease of use within the application architecture.
+
+Use of pattern in application:
+<img width="173" alt="Captura de pantalla 2023-10-03 a la(s) 23 55 32" src="https://github.com/ISIS3510-202320-Team21/Wiki/assets/69881081/8658bad4-e227-410d-9a15-ccf356340ee4">
 
 #### 3. **Strategy pattern:**
 
@@ -74,10 +80,12 @@ In the iOS application context, the Strategy Pattern can be applied in various s
 
 In this way, the Strategy Pattern ensures that the behavior of the buttons can be changed or extended without altering the FooterView or other related components. It promotes flexibility and maintainability by allowing the client code (the view in this case) to be decoupled from the specifics of the algorithms (button actions).
 
+Use of pattern in application:
+<img width="288" alt="Captura de pantalla 2023-10-03 a la(s) 23 56 05" src="https://github.com/ISIS3510-202320-Team21/Wiki/assets/69881081/0c97bb91-37d9-4376-a554-8d5c9857a2f1">
+
 #### 4. **Repository pattern:**
 
 The Repository pattern will be used to abstract the data access logic. Repositories will provide a clean API for the use cases to interact with the data storage (database, network, etc.).
-
 
 ## List of implemented features (IF)
 
