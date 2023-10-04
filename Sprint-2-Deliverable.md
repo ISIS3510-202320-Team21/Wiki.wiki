@@ -65,6 +65,6 @@ We created a backend job to check users data and predict what sport they would l
 
 6. User takes photo for profile picture
 
-Using the camera sensor, the user will be able to take a photo and set it as their profile picture.
+Using the camera sensor, the user will be able to take a photo and set it as their profile picture. This so other people can see it and be sure they are meeting with the right person.
 
 ## Ethics video
