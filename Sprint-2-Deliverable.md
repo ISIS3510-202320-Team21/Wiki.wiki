@@ -48,4 +48,6 @@ iOS patterns
 
 ## List of implemented features (IF)
 
-List all the features implemented in this sprint.
+### Smart feature
+
+We created a backend job to check users data and predict what sport they would likely be playing in the next few days. We created it using _SQLAlchemy_ to access the data and _schedule_ to create the jobs for the prediction analysis. We have two types of predictions: one based on the user likes and the other one on all the likes of the users of the platform. After that, we send a customized notification to the user with the prediction made with the app.
