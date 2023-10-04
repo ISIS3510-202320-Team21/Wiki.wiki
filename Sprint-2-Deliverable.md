@@ -40,13 +40,43 @@ Lastly, the Abstraction layer sits at the foundation, connecting the Data layer 
 In this section of the code, dependency injection is used. On the Bloc side, they manage the injection of Blocs using that MultiBlocProvider.<br>
 ![BloC and injection ss](https://github.com/ISIS3510-202320-Team21/Wiki/assets/78188265/0008066c-a2be-4dce-8969-a267c246729d)
 
-
-
 ### iOS
 
 iOS patterns
 
-The Builder Pattern was used in the shared views so that both the Header and the Footer could be reused and tailored to each specific view.
+#### 1. **MVVM (Model-View-ViewModel) Pattern:** 
+
+This pattern separates the presentation logic from the user interface, providing a structured way to develop applications.
+
+_Model:_ Represents the application's data and business logic. It notifies the ViewModel about changes in the data.
+
+_View:_ Represents the user interface elements. It observes the ViewModel and updates itself when the ViewModel's state changes.
+
+_ViewModel:_ Acts as an intermediary between the Model and the View. It processes data from the Model and prepares it for the View. It also contains the presentation logic and state for the View. The ViewModel notifies the View about changes in the data.
+
+The Model-View-ViewModel (MVVM) pattern offers significant advantages for Swift and iOS development. By enforcing a clear separation of concerns, MVVM enhances code maintainability and testability. ViewModels act as intermediaries, isolating UI logic from the user interface components, making it easy to unit test the business logic independently of the UI. This separation also allows for reusability of ViewModels across different parts of the application, reducing redundant code. MVVM's reactive nature aligns well with Swift's modern reactive programming frameworks like Combine, facilitating seamless handling of asynchronous events and data updates. Additionally, MVVM integrates seamlessly with SwiftUI, Apple's declarative UI framework, leveraging its powerful features like two-way data binding and enabling developers to build robust, responsive, and maintainable iOS applications.
+
+#### 2. **Composite pattern:**
+
+The Composite Pattern is a structural design pattern that allows you to compose objects into tree-like structures to represent part-whole hierarchies. It lets clients treat individual objects and compositions of objects uniformly. In essence, it enables you to work with both individual objects and compositions of objects in a consistent manner.
+
+In the application context, the Composite Pattern was implemented when structuring the components of the iOS application. Specifically, the FooterView and HeaderView components were designed to conform to a common protocol named AppComponent. This protocol acts as the interface that both individual UI components (like headers and footers) and composite components (like complete views) adhere to. This structuring allows for the uniform treatment of individual components and compositions, following the principles of the Composite Pattern.
+
+By implementing the Composite Pattern, we ensured that both individual UI elements and entire views can be handled uniformly, promoting modularity, flexibility, and ease of use within the application architecture.
+
+#### 3. **Strategy pattern:**
+
+The Strategy Pattern is a behavioral design pattern that defines a family of algorithms, encapsulates each algorithm, and makes them interchangeable. It allows a client to choose an algorithm from a family of algorithms at runtime without altering the context using the algorithm.
+
+In the context of software development, the Strategy Pattern is useful when you want to define a class that has multiple behaviors or algorithms and allows the client to choose the appropriate one at runtime. It promotes loose coupling between the client and the specific implementation of the algorithm.
+
+In the iOS application context, the Strategy Pattern can be applied in various scenarios. For example, in the developed application, in the view FooterView, different button actions (strategies) were encapsulated as implementations of the ButtonActionStrategy protocol. Depending on the specific scenario or user interaction, different strategies (button actions) can be assigned to buttons, allowing the app to behave differently based on user actions without modifying the view or the model.
+
+In this way, the Strategy Pattern ensures that the behavior of the buttons can be changed or extended without altering the FooterView or other related components. It promotes flexibility and maintainability by allowing the client code (the view in this case) to be decoupled from the specifics of the algorithms (button actions).
+
+#### 4. **Repository pattern:**
+
+The Repository pattern will be used to abstract the data access logic. Repositories will provide a clean API for the use cases to interact with the data storage (database, network, etc.).
 
 
 ## List of implemented features (IF)
