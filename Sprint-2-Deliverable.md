@@ -19,7 +19,7 @@ In the presentation of the Analytics Dashboard, you can find graphical answers t
 ## Architectural design
 
 ### Backend
-![Clase UML](https://github.com/ISIS3510-202320-Team21/Wiki/assets/78223088/d23a9424-f067-440b-b729-0f341ebbd179)
+![Clase UML-2](https://github.com/ISIS3510-202320-Team21/Wiki/assets/78223088/66526bd2-ab5a-4713-bb0e-957a9a42510d)
 
 We chose 4 specific patterns and styles for the backend, we have: MVC, RESTful api, dependency injection and singleton. These patterns help to improve the structure, maintainability, and efficiency of the backend code. MVC separates concerns, RESTful principles provide a standardized API design, dependency injection promotes flexibility and testability, and the Singleton pattern offers centralized control over the application's behavior. 
 
