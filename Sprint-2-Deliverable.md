@@ -63,4 +63,8 @@ The Builder Pattern was used in the shared views so that both the Header and the
 
 We created a backend job to check users data and predict what sport they would likely be playing in the next few days. We created it using _SQLAlchemy_ to access the data and _schedule_ to create the jobs for the prediction analysis. We have two types of predictions: one based on the user likes and the other one on all the likes of the users of the platform. After that, we send a customized notification to the user with the prediction made with the app.
 
+6. User takes photo for profile picture
+
+Using the camera sensor, the user will be able to take a photo and set it as their profile picture.
+
 ## Ethics video
