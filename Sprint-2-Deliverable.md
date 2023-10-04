@@ -69,6 +69,6 @@ Using the camera sensor, the user will be able to take a photo and set it as the
 
 7. Show user's local weather
 
-Using an API (external service) the app could tell the user if the weather its apt for going out and practicing sports outside. The feature will know the current location of the user (context aware) 
+Using an API (external service) the app could tell the user if the weather is apt for going out and practicing sports outside. The feature will know the current location of the user (context aware).
 
 ## Ethics video
