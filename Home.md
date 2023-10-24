@@ -17,5 +17,7 @@
 ## 2. Sprint 2
    - ### [MS7](MS7)
    - ### [Sprint 2 Deliverable](Sprint-2-Deliverable)
+## 3. Sprint 3
+ - ### [Sprint 3 Deliverable](Sprint-3-Deliverable)
 
 
