@@ -1,8 +1,8 @@
 # Features
 # Business Questions
-1. 
-2. 
-3.
+1. What is the most common weather condition on the courts when users make a reservation? (Type 4: )
+2. What are the most inquired about sports during the week? (Type 2: )
+3. Which court has provided the best experience in matches? (Type 4: )
 4.
 5.
 6.
