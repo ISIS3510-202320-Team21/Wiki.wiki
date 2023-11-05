@@ -14,7 +14,7 @@
 7. Show user's local weather
 
 # Business Questions
-1. What is the most common weather condition on the courts when users make a reservation? (Type 4: )
+1. What is the most common weather condition on the courts when users make a reservation? (Type 4: We can sell this data to court owners so they can know users' preferred weather conditions for playing their matches and make decisions about pricing based on the weather.)
 2. What are the most inquired about sports during the week? (Type 2: )
 3. Which court has provided the best experience in matches? (Type 4: )
 4.
