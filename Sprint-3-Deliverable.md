@@ -14,7 +14,13 @@ To optimize data usage when connectivity is restored, we've introduced mechanism
 - The Weather API connection will display an 'Offline' message instead of the weather data when users lose their connection.
 - In such scenarios, the app will also display a snackbar message to notify users of the lack of internet.
 - When the connection is lost, only approved and completed matches will be displayed in the 'My Matches' section, along with an 'offline' message accompanied by an icon.
+
 # Local Storage Strategy
+We employ local storage to retain various types of data, enhancing the user experience. This includes the user's profile, encompassing their status, essential personal details, and match-related information. Additionally, we store fundamental information about approved and completed matches.
+
+To bolster data security, we locally encrypt the user's basic personal information. Each time a user logs in, this data is updated locally to ensure that the most recent information is readily available in case of a connection loss. To maintain data consistency, local data is overwritten with each login, ensuring the accuracy of stored information.
+
+Furthermore, when a user experiences a network interruption, we intelligently cache certain permissible requests locally. When the connection is reestablished, these requests are automatically dispatched to the server. This ensures a seamless and responsive user experience.
 - The currently-logged-user's information will be stored locally in order to persist this information between views and in the case of a connection loss. We will also store approved matches for the user so that they can be viewed even without the internet.
 
 # Multi-Threading Strategy
