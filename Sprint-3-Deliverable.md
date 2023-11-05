@@ -10,7 +10,7 @@
 - User actions will be restricted when there is no connection. No data modification requests will be allowed.
 - The Weather API connection will display an 'Offline' message instead of the weather data when users lose their connection.
 - App will display a snackbar message notifying the lack of internet.
-- Display approved and completed matches in the 'My Matches' section when the connection is lost, and also show an 'offline' message with an icon.
+- When the connection is lost, only approved and completed matches will be displayed in the 'My Matches' section, along with an 'offline' message accompanied by an icon.
 # Local Storage Strategy
 - The currently-logged-user's information will be stored locally in order to persist this information between views and in the case of a connection loss. We will also store approved matches for the user so that they can be viewed even without the internet.
 
