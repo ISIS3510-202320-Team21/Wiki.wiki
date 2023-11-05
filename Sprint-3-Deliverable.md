@@ -1,4 +1,18 @@
 # Features
+1. Login and Signup
+
+2. Creation of matches
+
+3. Profile viewing
+
+4. Landing page
+
+5. Prediction of what sport the users would likely to play in the next few days
+
+6. User takes photo for profile picture
+
+7. Show user's local weather
+
 # Business Questions
 1. What is the most common weather condition on the courts when users make a reservation? (Type 4: )
 2. What are the most inquired about sports during the week? (Type 2: )
