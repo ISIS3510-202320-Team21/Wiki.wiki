@@ -33,4 +33,4 @@ Our asynchronous programming libraries expertly handle many aspects of thread an
 - Backend API requests are processed asynchronously. In the iOS app, we employ the dataTask function and a guard control structure, enabling us to execute asynchronous HTTP requests efficiently.
 
 # Cache Strategies
-
+We've incorporated a caching system to retain static images utilized within the application, including icons and logos. These cached images remain constant and do not undergo changes over time. In the event of cache clearance, the same images are reloaded. To ensure the seamless restoration of images after cache clearance, we've implemented a scheduled job to monitor the cache and perform image restoration as needed.
