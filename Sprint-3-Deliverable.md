@@ -8,7 +8,7 @@
 6.
 # Eventual connectivity Strategies
 - User actions will be limited when there's no connection. No data modification requests will be allowed.
-- Weather API connection will display an Offline text instead of the weather.
+- Weather API connection will display an Offline text instead of the weather when the users lost their connection.
 - App will display a snackbar message notifying the lack of internet.
 - Display approved and completed matches in the 'My Matches' section when the connection is lost, and also show an 'offline' message with an icon.
 # Local Storage Strategy
