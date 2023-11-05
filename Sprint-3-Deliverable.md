@@ -26,5 +26,11 @@ Furthermore, when a user experiences a network interruption, we intelligently ca
 - Additionally, approved and finished matches' details are stored locally to allow users to access them even without an internet connection.
 
 # Multi-Threading Strategy
+In the backend of our application, we leverage the Python threading library, while in the Flutter frontend, we harness Dart's async library. These powerful libraries provide an effective means to perform tasks concurrently. We efficiently manage concurrent tasks, including API requests and data processing, without impeding the main application thread, thereby preserving the responsiveness of the user interface.
+
+Our asynchronous programming libraries expertly handle many aspects of thread and task management. Currently, we do not encounter resource-intensive tasks that necessitate further optimization strategies. Our application's multi-threading mechanisms are well-equipped to ensure smooth and efficient operation.
 
 - Backend API requests are processed asynchronously. In the iOS app, we employ the dataTask function and a guard control structure, enabling us to execute asynchronous HTTP requests efficiently.
+
+# Cache Strategies
+
