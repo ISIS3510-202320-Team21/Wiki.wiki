@@ -21,7 +21,9 @@ We employ local storage to retain various types of data, enhancing the user expe
 To bolster data security, we locally encrypt the user's basic personal information. Each time a user logs in, this data is updated locally to ensure that the most recent information is readily available in case of a connection loss. To maintain data consistency, local data is overwritten with each login, ensuring the accuracy of stored information.
 
 Furthermore, when a user experiences a network interruption, we intelligently cache certain permissible requests locally. When the connection is reestablished, these requests are automatically dispatched to the server. This ensures a seamless and responsive user experience.
-- The currently-logged-user's information will be stored locally in order to persist this information between views and in the case of a connection loss. We will also store approved matches for the user so that they can be viewed even without the internet.
+
+- The currently-logged-user's information will be stored locally in order to persist this information between views and in the case of a connection loss. 
+- Additionally, approved and finished matches' details are stored locally to allow users to access them even without an internet connection.
 
 # Multi-Threading Strategy
 
