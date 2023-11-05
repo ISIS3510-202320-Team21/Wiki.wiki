@@ -27,4 +27,4 @@ Furthermore, when a user experiences a network interruption, we intelligently ca
 
 # Multi-Threading Strategy
 
-The Backend API requests are all handled asynchronously. In the iOS app is implemented using the dataTask function and guard control structure which allows us to perform asynchronous http requests.
+- Backend API requests are processed asynchronously. In the iOS app, we employ the dataTask function and a guard control structure, enabling us to execute asynchronous HTTP requests efficiently.
