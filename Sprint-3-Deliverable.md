@@ -38,6 +38,7 @@ Furthermore, when a user experiences a network interruption, we intelligently ca
 
 - The currently-logged-user's information will be stored locally in order to persist this information between views and in the case of a connection loss. 
 - Additionally, approved and finished matches' details are stored locally to allow users to access them even without an internet connection.
+- The most frequently accessed sports of the week are saved in local storage and are only queried if there is no internet connection. They are updated each time they are fetched from the internet, ensuring they reflect the most current status.
 
 # Multi-Threading Strategy
 In the backend of our application, we leverage the Python threading library, while in the Flutter frontend, we harness Dart's async library. These powerful libraries provide an effective means to perform tasks concurrently. We efficiently manage concurrent tasks, including API requests and data processing, without impeding the main application thread, thereby preserving the responsiveness of the user interface.
