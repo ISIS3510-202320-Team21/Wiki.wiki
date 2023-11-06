@@ -49,3 +49,6 @@ We have not encountered the need for more complex concurrency management strateg
 
 # Cache Strategies
 We've incorporated a caching system to retain static images utilized within the application, including icons and logos. These cached images remain constant and do not undergo changes over time. In the event of cache clearance, the same images are reloaded. To ensure the seamless restoration of images after cache clearance, we've implemented a scheduled job to monitor the cache and perform image restoration as needed.
+
+# Ethics
+
