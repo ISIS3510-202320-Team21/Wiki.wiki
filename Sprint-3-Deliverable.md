@@ -42,9 +42,9 @@ Furthermore, when a user experiences a network interruption, we intelligently ca
 
 # Multi-Threading Strategy
 In our application, both the backend and the frontend are meticulously designed to handle concurrent operations seamlessly. In the backend, we utilize the Python threading library to execute multiple tasks simultaneously, optimizing our server's performance and responsiveness. Meanwhile, on the Flutter frontend, we adopt Dart's async library, allowing us to perform asynchronous operations effectively.
-
+## Flutter
 All our backend calls are based on async, utilizing the repository design pattern to ensure that all interactions with the server are asynchronous. This approach, combined with async-await usage for certain calendar-related operations in Flutter, guarantees that our application remains responsive and efficient. The asynchronous programming libraries adeptly manage threading and task scheduling without overwhelming the main thread, keeping the UI fluid and responsive.
-
+## iOS
 We have not encountered the need for more complex concurrency management strategies, as our current threading and async operations handle the application's load well. Backend API requests are handled asynchronously, and in our iOS app, we use the dataTask function with guard clauses to perform HTTP requests, ensuring fast and efficient network communication without blocking the user interface.
 
 # Cache Strategies
