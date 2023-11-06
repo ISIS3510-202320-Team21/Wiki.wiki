@@ -22,6 +22,6 @@
 
 ## Code repositories
 - [Backend](https://github.com/ISIS3510-202320-Team21/backend)
-- [Flutter Sports](https://github.com/ISIS3510-202320-Team21/flutter_sports_app)
+- [Flutter](https://github.com/ISIS3510-202320-Team21/flutter_sports_app)
 - [iOS-Swift](https://github.com/ISIS3510-202320-Team21/iOS-Swift)
 
