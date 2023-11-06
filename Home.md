@@ -21,10 +21,10 @@
  - ### [Sprint 3 Deliverable](Sprint-3-Deliverable)
 
 # Code repositories
-- [Backend](https://github.com/ISIS3510-202320-Team21/backend)
-- [Flutter](https://github.com/ISIS3510-202320-Team21/flutter_sports_app)
-- [iOS-Swift](https://github.com/ISIS3510-202320-Team21/iOS-Swift)
+## [Backend](https://github.com/ISIS3510-202320-Team21/backend)
+## [Flutter](https://github.com/ISIS3510-202320-Team21/flutter_sports_app)
+## [iOS-Swift](https://github.com/ISIS3510-202320-Team21/iOS-Swift)
 # TODO Boards
-- [WIKI](https://github.com/orgs/ISIS3510-202320-Team21/projects/1)
-- [Flutter](https://github.com/orgs/ISIS3510-202320-Team21/projects/4/views/1)
-- [Swift](https://github.com/orgs/ISIS3510-202320-Team21/projects/5/views/1)
+## [WIKI](https://github.com/orgs/ISIS3510-202320-Team21/projects/1)
+## [Flutter](https://github.com/orgs/ISIS3510-202320-Team21/projects/4/views/1)
+## [Swift](https://github.com/orgs/ISIS3510-202320-Team21/projects/5/views/1)
