@@ -17,9 +17,9 @@
 1. What is the most common weather condition on the courts when users make a reservation? (Type 4: We can sell this data to court owners so they can know users' preferred weather conditions for playing their matches and make decisions about pricing based on the weather).
 2. What are the most inquired sports during the week? (Type 2: With this data, we can determine which sports are trending and provide intelligent recommendations to the user).
 3. Which court has provided the best experience in matches? (Type 4: This data can be sold to court owners so that they can receive feedback about the overall user experience at their courts and make improvements if necessary).
-4.
-5.
-6.
+4. Who is the user's most played adversary? (Type 2: With this data we can identify the users friends and recommend a better, quicker way to do matchmaking)
+5. How many matches does the user book weekly on average? (Type 4 & 2: We could use this information to profile our users and sell that information to sporting brands who might look for regular athletes or gyms that look for new recruits.
+6. How many matches has the user cancelled in the last month? (Type 2: We could use this information to limit the usage of our services to users who are likely to cancel their match, thus increasing the users satisfaction)  
 # Eventual connectivity Strategies
 Our connectivity strategies come into play exclusively in situations where no network connection is available. In the case of slower network connections, which have minimal impact on our application's performance, these strategies remain dormant. We have implemented a robust state manager to continually monitor the device's connection status, enabling us to adjust application states based on the network connection's availability.
 
@@ -51,4 +51,4 @@ We have not encountered the need for more complex concurrency management strateg
 We've incorporated a caching system to retain static images utilized within the application, including icons and logos. These cached images remain constant and do not undergo changes over time. In the event of cache clearance, the same images are reloaded. To ensure the seamless restoration of images after cache clearance, we've implemented a scheduled job to monitor the cache and perform image restoration as needed.
 
 # Ethics
-
+[ETHICS VIDEO](https://youtu.be/uPhxMeo5mOA)
