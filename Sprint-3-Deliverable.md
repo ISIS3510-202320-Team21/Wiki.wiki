@@ -26,8 +26,13 @@ Our connectivity strategies come into play exclusively in situations where no ne
 To optimize data usage when connectivity is restored, we've introduced mechanisms designed to enhance server requests. For instance, when a request fails due to a lack of connection, we store it for later retry once the connection is reestablished. This ensures that user actions are synchronized with server actions when connectivity returns. These locally stored requests are processed without directly interfering with the broader data synchronization between the server and the user.
 - When there is no network connection, user actions will be restricted, preventing any data modification requests.
 - The Weather API connection will display an 'Offline' message instead of the weather data when users lose their connection.
+<img width="340" alt="Captura de pantalla 2023-11-06 a la(s) 11 05 10 p m" src="https://github.com/ISIS3510-202320-Team21/Wiki/assets/78188265/319bbbf0-dd5e-40fe-acaf-9448ae648a29">
+
 - In such scenarios, the app will also display a snackbar message to notify users of the lack of internet.
+<img width="336" alt="Captura de pantalla 2023-11-06 a la(s) 11 07 45 p m" src="https://github.com/ISIS3510-202320-Team21/Wiki/assets/78188265/5c32f941-a795-452b-9638-3e54fb415cfa">
+
 - When the connection is lost, only approved and finished matches will be displayed in the 'My Matches' section, along with an 'offline' message accompanied by an icon.
+<img width="350" alt="Captura de pantalla 2023-11-06 a la(s) 11 10 54 p m" src="https://github.com/ISIS3510-202320-Team21/Wiki/assets/78188265/799371ae-e932-4630-a8a3-d76b36ea1396">
 
 # Local Storage Strategy
 We employ local storage to retain various types of data, enhancing the user experience. This includes the user's profile, encompassing their status, essential personal details, and match-related information. Additionally, we store fundamental information about approved and completed matches.
