@@ -36,5 +36,5 @@
 ## [iOS](https://github.com/ISIS3510-202320-Team21/iOS-Swift/milestone/2)
 # Milestone with issues SPRINT 4
 ## [WIKI](https://github.com/ISIS3510-202320-Team21/Wiki/milestone/4) This correspond to Wiki distribution, related to documentation.
-## [FLUTTER](https://github.com/ISIS3510-202320-Team21/flutter_sports_app/milestone/3) This correspond to distribution inside our group, related to code.
-## [iOS](https://github.com/ISIS3510-202320-Team21/iOS-Swift/milestone/3) This correspond to distribution inside our group, related to code.
+## [FLUTTER](https://github.com/ISIS3510-202320-Team21/flutter_sports_app/milestone/3) This correspond to distribution inside our group, related to code PR and ETC.
+## [iOS](https://github.com/ISIS3510-202320-Team21/iOS-Swift/milestone/3) This correspond to distribution inside our group, related to code PR and ETC.
