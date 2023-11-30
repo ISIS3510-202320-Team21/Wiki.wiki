@@ -40,6 +40,10 @@ In essence, the app's value proposition is its ability to seamlessly blend sport
 - The 'Preferred Match' feature will indicate a lack of internet connectivity with a message like "No internet connection available." _**Brian R.**_
 ## Sprint 4
 
+- Pie Chart of Matches Per Sport: When offline, the app will display this data from Local Storage. To indicate the offline status, an "Offline" indicator will appear in the top right corner, beneath the user's name. This ensures users are aware they are viewing stored data and not real-time updates. Brian R. | ? iOS team
+
+- Virtual Podium for Top Weekly Sports Partners: Similarly, this feature will access data from Local Storage in offline mode. An "Offline" message will also be displayed in the top right corner, alerting the user that the information is based on the most recent online data. Brian R. | ? iOS team
+
 # Local Storage Strategies
 
 ## Sprint 3
