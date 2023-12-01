@@ -19,17 +19,31 @@ In essence, the app's value proposition is its ability to seamlessly blend sport
 1. The feature displays a Pie Chart of matches per sport, visually representing each sport's popularity and encouraging diverse physical activity for balanced fitness. **_Brian R._**
 
 2. The feature displays a virtual podium showcasing the user's top 3 sports partners for the week, visually celebrating these key connections and encouraging continued collaboration and community engagement. **_Brian R._**
+
+3. The feature sends a push notification to the users device when a match that has been confirmed by both players is 5 minutes into the future reminding both the match, the sport and the sport partner's name. **_Juan R Diaz_**
+
+4.  
 # Business Questions
 ## Sprint 1
+### Type 2
+- How often does the user uses the app in a week? **_Juan R Diaz_**
+
 ### Type 4
 - What sports are being booked the most in the most expensive/luxurious courts in the city? _**Brian R.**_
+
 ## Sprint 2
 ### Type 2
 - Are the users mostly of the University of Los Andes? **_Brian R._**
+### Type 4
+- Are there peak hours when the courts are more popular? **_Juan R Diaz_**
 ## Sprint 3
+### Type 2
+- Who is the user's most played adversary? **_Juan R Diaz_**
 ### Type 3
 - What are the most inquired sports during the week? **_Brian R._**
 ## Sprint 4
+### Type 1
+- Does the application crash while in use? Are there any weak points in the app? **_Juan R Diaz_**
 ### Type 2
 - What patterns of user interaction with removed matches can inform about feature preferences for future app updates? _**Brian R.**_
 
