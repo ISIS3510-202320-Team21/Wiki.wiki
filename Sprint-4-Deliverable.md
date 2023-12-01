@@ -42,10 +42,9 @@ In essence, the app's value proposition is its ability to seamlessly blend sport
 ### Type 3
 - What are the most inquired sports during the week? **_Brian R._**
 ## Sprint 4
-### Type 1
-- Does the application crash while in use? Are there any weak points in the app? **_Juan R Diaz_**
 ### Type 2
 - What patterns of user interaction with removed matches can inform about feature preferences for future app updates? _**Brian R.**_
+- When was the user's last match scheduled? _**Juan R Diaz**_
 
 # Eventual connectivity strategies
 ## Sprint 3
