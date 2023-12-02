@@ -25,6 +25,8 @@ In essence, the app's value proposition is its ability to seamlessly blend sport
 
 3. The feature sends a push notification to the users device when a match that has been confirmed by both players is 5 minutes into the future reminding both the match, the sport and the sport partner's name. **_Juan R Diaz_**
 
+4. The feature allows users to send claims regarding their experiences on the app. _**Juan S. Hoyos
+
 4.  
 # Business Questions
 ## Sprint 1
