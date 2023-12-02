@@ -17,6 +17,7 @@ In essence, the app's value proposition is its ability to seamlessly blend sport
 4. Landing page | ? iOS team**_
 ## Sprint 3
 1. Prediction of what sport the users would likely to play in the next few days. **_Brian R._**
+2. Calculate which is the favorite weather for users to reserve matches. **_Juan S. Hoyos._**
 ## Sprint 4
 1. The feature displays a Pie Chart of matches per sport, visually representing each sport's popularity and encouraging diverse physical activity for balanced fitness. **_Brian R._**
 
