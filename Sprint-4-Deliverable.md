@@ -14,7 +14,7 @@ In essence, the app's value proposition is its ability to seamlessly blend sport
 1. Login and Signup. _**Brian R | ? iOS team**_
 2. Creation of matches. _**Brian R | ? iOS team**_
 3. Show user's local weather. _**Juan S. Hoyos | ? iOS team**_
-4. Landing page | ? iOS team**_
+4. Landing page. _**Juan S. Hoyos | ? iOS team**_
 ## Sprint 3
 1. Prediction of what sport the users would likely to play in the next few days. **_Brian R._**
 2. Calculate which is the favorite weather for users to reserve matches. **_Juan S. Hoyos._**
