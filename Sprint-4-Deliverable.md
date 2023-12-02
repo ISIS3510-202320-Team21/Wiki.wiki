@@ -54,6 +54,7 @@ In essence, the app's value proposition is its ability to seamlessly blend sport
 ### Type 2
 - What patterns of user interaction with removed matches can inform about feature preferences for future app updates? _**Brian R.**_
 - When was the user's last match scheduled? _**Juan R Diaz**_
+- What are the recommended weathers for playing certain sports? **_Juan S. Hoyos._**
 
 # Eventual connectivity strategies
 ## Sprint 3
