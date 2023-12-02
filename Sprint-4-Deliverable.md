@@ -32,9 +32,11 @@ In essence, the app's value proposition is its ability to seamlessly blend sport
 ## Sprint 1
 ### Type 2
 - How often does the user uses the app in a week? **_Juan R Diaz_**
+- What is the user’s favorite sport? _**Juan S. Hoyos.**_
 
 ### Type 4
 - What sports are being booked the most in the most expensive/luxurious courts in the city? _**Brian R.**_
+- Is there a most popular court in the city? _**Juan S. Hoyos.**_
 
 ## Sprint 2
 ### Type 2
