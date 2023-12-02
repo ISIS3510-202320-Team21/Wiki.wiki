@@ -48,6 +48,8 @@ In essence, the app's value proposition is its ability to seamlessly blend sport
 - Who is the user's most played adversary? **_Juan R Diaz_**
 ### Type 3
 - What are the most inquired sports during the week? **_Brian R._**
+### Type 4
+- What is the most common weather condition on the courts when users make a reservation? **_Juan S. Hoyos._**
 ## Sprint 4
 ### Type 2
 - What patterns of user interaction with removed matches can inform about feature preferences for future app updates? _**Brian R.**_
