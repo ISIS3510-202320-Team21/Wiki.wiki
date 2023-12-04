@@ -153,7 +153,9 @@ Additionally, an optimization strategy includes Avoiding Unnecessary State Updat
 ## Sprint 1
 ### Type 2
 - How often does the user uses the app in a week? **_Juan R Diaz_**
-- What's the users favourite sport? **_Diego A. Tovar_**
+
+### Type 3
+- Which functionalities are being used the least? **_Diego A. Tovar_**
 
 ### Type 4
 - What sports are being booked the most in the most expensive/luxurious courts in the city? _**Brian R.**_
@@ -163,12 +165,14 @@ Additionally, an optimization strategy includes Avoiding Unnecessary State Updat
 ### Type 2
 - Are the users mostly of the University of Los Andes? **_Brian R._**
 - What is the user’s favorite sport? _**Juan S. Hoyos.**_
+- Are the users mostly of the University of Los Andes? **_Diego A. Tovar_**
 
 ### Type 4
 - Are there peak hours when the courts are more popular? **_Juan R Diaz_**
 ## Sprint 3
 ### Type 2
 - Who is the user's most played adversary? **_Juan R Diaz_**
+- How many matches has the user cancelled in the last month? **_Diego A. Tovar_**
 ### Type 3
 - What are the most inquired sports during the week? **_Brian R._**
 ### Type 4
@@ -181,7 +185,7 @@ Additionally, an optimization strategy includes Avoiding Unnecessary State Updat
 
 # Eventual connectivity strategies
 ## Sprint 3
-- When there's a loss of internet connection, a SnackBar notification will appear, displaying a message such as "Internet connection lost. Please check your connection." _**Brian R. | ? iOS team**_
+- When there's a loss of internet connection, a SnackBar notification will appear, displaying a message such as "Internet connection lost. Please check your connection." _**Brian R. | Diego A. Tovar iOS team**_
 
 - The 'Preferred Match' feature will indicate a lack of internet connectivity with a message like "No internet connection available." _**Brian R. | ? iOS team**_
 ## Sprint 4
@@ -205,7 +209,7 @@ Additionally, an optimization strategy includes Avoiding Unnecessary State Updat
 ### Flutter
 All our backend calls are based on async, utilizing the repository design pattern to ensure that all interactions with the server are asynchronous. This approach, combined with async-await usage for certain calendar-related operations in Flutter, guarantees that our application remains responsive and efficient. The asynchronous programming libraries adeptly manage threading and task scheduling without overwhelming the main thread, keeping the UI fluid and responsive. 
 ### iOS
-?
+Likewise, all of our backed calls are executed using a dataTask which makes the handling of the http requests asynchronous. This allows for a fluid responsiveness of the app.
 ## Sprint 4
 ### Flutter
 
@@ -219,4 +223,4 @@ We've incorporated a caching system to retain static images utilized within the 
 
 # Views
 ## Sprint 4
-- 
+- Claims View iOS _**Diego A. Tovar**_
