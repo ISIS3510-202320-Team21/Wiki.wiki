@@ -67,10 +67,10 @@ A micro-optimization can be applied to the way the initState method loads the da
 ##### After:
 
 #### CPU:
-![image](https://github.com/ISIS3510-202320-Team21/Wiki/assets/69652100/cc6bc987-cf66-4276-a7f0-1edff75dce12)
+
 
 ##### Before:
-
+![image](https://github.com/ISIS3510-202320-Team21/Wiki/assets/69652100/cc6bc987-cf66-4276-a7f0-1edff75dce12)
 ##### After:
 
 #### Conclusions:
