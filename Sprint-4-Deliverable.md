@@ -136,12 +136,13 @@ Additionally, an optimization strategy includes Avoiding Unnecessary State Updat
 2. Creation of matches. _**Brian R | ? iOS team**_
 3. Show user's local weather. _**Juan S. Hoyos | ? iOS team**_
 4. Landing page. _**Juan S. Hoyos | ? iOS team**_
-5. Profile page. _**Diego A. Tovar**_
+5. Profile page - Photo functionality. _**Diego A. Tovar**_
 ## Sprint 3
 1. Prediction of what sport the users would likely to play in the next few days. **_Brian R._**
 2. Calculate which is the favorite weather for users to reserve matches. **_Juan S. Hoyos._**
+3. General eventual connectivity NetworkMonitor (Global Notification) **_Diego A. Tovar._**
 ## Sprint 4
-1. The feature displays a Bar Chart of matches per sport betweeen two dates, visually representing each sport's popularity and encouraging diverse physical activity for balanced fitness. **_Brian R._**
+1. The feature displays a Bar Chart of matches per sport between two dates, visually representing each sport's popularity and encouraging diverse physical activity for balanced fitness. **_Brian R._**
 
 2. The feature sends a push notification to the users device when a match that has been confirmed by both players is 5 minutes into the future reminding both the match, the sport and the sport partner's name. **_Juan R Diaz_**
 
