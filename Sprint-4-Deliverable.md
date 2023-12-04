@@ -148,11 +148,12 @@ Additionally, an optimization strategy includes Avoiding Unnecessary State Updat
 
 3. The feature allows users to send claims regarding their experiences on the app. **_Juan S. Hoyos._**
 
-4.  
+4. Claims view allows to check various users experience in the app (iOS). **_Diego A. Tovar_**
 # Business Questions
 ## Sprint 1
 ### Type 2
 - How often does the user uses the app in a week? **_Juan R Diaz_**
+- What's the users favourite sport? **_Diego A. Tovar_**
 
 ### Type 4
 - What sports are being booked the most in the most expensive/luxurious courts in the city? _**Brian R.**_
@@ -162,6 +163,7 @@ Additionally, an optimization strategy includes Avoiding Unnecessary State Updat
 ### Type 2
 - Are the users mostly of the University of Los Andes? **_Brian R._**
 - What is the user’s favorite sport? _**Juan S. Hoyos.**_
+
 ### Type 4
 - Are there peak hours when the courts are more popular? **_Juan R Diaz_**
 ## Sprint 3
