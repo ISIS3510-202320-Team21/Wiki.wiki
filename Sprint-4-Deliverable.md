@@ -136,6 +136,7 @@ Additionally, an optimization strategy includes Avoiding Unnecessary State Updat
 2. Creation of matches. _**Brian R | ? iOS team**_
 3. Show user's local weather. _**Juan S. Hoyos | ? iOS team**_
 4. Landing page. _**Juan S. Hoyos | ? iOS team**_
+5. Profile page. _**Diego A. Tovar**_
 ## Sprint 3
 1. Prediction of what sport the users would likely to play in the next few days. **_Brian R._**
 2. Calculate which is the favorite weather for users to reserve matches. **_Juan S. Hoyos._**
