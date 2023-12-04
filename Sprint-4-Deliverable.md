@@ -9,6 +9,26 @@ In essence, the app's value proposition is its ability to seamlessly blend sport
 
 # Micro Optimizations
 
+# Login and Signup
+
+There are multiple instances where Theme.of(context) is called to access various aspects of the theme, such as text styles and color schemes. These calls are repeated throughout different parts of the build method. A micro-optimization can be applied by centralizing the access to the theme attributes at the beginning of the build method and then reusing these references throughout the code. This approach reduces the number of times Theme.of(context) is invoked, which can be beneficial, especially if the build method is called frequently.
+
+A micro-optimization can be applied to the way the initState method loads the data for roles, universities, and genders. Currently, the initState method is dispatching three separate events to the FetchBloc to load each data type individually. This approach can be optimized by combining these data fetches into a single event, thereby reducing the number of state changes and potentially streamlining the data loading process.
+
+# Create Match
+
+As the most crucial micro-optimization, I focused on managing state and subscriptions in the initState and dispose methods. This is essential for efficient resource management and preventing memory leaks, which are critical for the performance of any app.
+In the code, I noticed a subscription to connectivity changes using Connectivity().onConnectivityChanged.listen(_updateConnectionStatus). It's vital to handle this properly to avoid memory leaks. I made sure to cancel this subscription in the dispose method, which is an excellent practice. However, I went further to ensure that all other subscriptions and resources are similarly managed.
+This optimization is crucial as it helps ensure the efficient use of device resources and prevents performance or stability issues related to memory leaks. In Flutter apps, especially those handling complex states and data, I believe that careful resource management is key for optimal performance.
+
+# Load Statistics
+
+First, in terms of StreamSubscription Management, the _connectivitySubscription is employed to monitor connectivity changes. Properly handling this subscription is essential to avert memory leaks. It's imperative to cancel this subscription within the dispose method, adhering to the best practice of disposing of subscriptions when they are no longer needed.
+Secondly, for Timer Management, the _updateTimer orchestrates periodic updates. Effectively managing timers is pivotal to prevent memory leaks. Ensuring that the timer is canceled within the dispose method is paramount. This action prevents callbacks from executing after the widget has been disposed of, safeguarding against unexpected behavior and resource leaks.
+Additionally, an optimization strategy includes Avoiding Unnecessary State Updates. In the _updateConnectionStatus method, setState is employed to update the isOffline state. It's essential to exercise discretion and update state only when necessary. Superfluous calls to setState can trigger unnecessary widget rebuilds, potentially impacting performance negatively.
+
+
+
 # Features
 ## Sprint 2
 1. Login and Signup. _**Brian R | ? iOS team**_
