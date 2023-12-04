@@ -183,6 +183,9 @@ Additionally, an optimization strategy includes Avoiding Unnecessary State Updat
 - When was the user's last match scheduled? _**Juan R Diaz**_
 - What are the recommended weathers for playing certain sports? **_Juan S. Hoyos._**
 
+### Type 2 & 3
+- What percentage of claims are positive about the app? _**Diego A. Tovar**_
+
 # Eventual connectivity strategies
 ## Sprint 3
 - When there's a loss of internet connection, a SnackBar notification will appear, displaying a message such as "Internet connection lost. Please check your connection." _**Brian R. | Diego A. Tovar iOS team**_
