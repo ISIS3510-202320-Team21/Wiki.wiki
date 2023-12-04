@@ -19,13 +19,11 @@ In essence, the app's value proposition is its ability to seamlessly blend sport
 1. Prediction of what sport the users would likely to play in the next few days. **_Brian R._**
 2. Calculate which is the favorite weather for users to reserve matches. **_Juan S. Hoyos._**
 ## Sprint 4
-1. The feature displays a Pie Chart of matches per sport, visually representing each sport's popularity and encouraging diverse physical activity for balanced fitness. **_Brian R._**
+1. The feature displays a Bar Chart of matches per sport betweeen two dates, visually representing each sport's popularity and encouraging diverse physical activity for balanced fitness. **_Brian R._**
 
-2. The feature displays a virtual podium showcasing the user's top 3 sports partners for the week, visually celebrating these key connections and encouraging continued collaboration and community engagement. **_Brian R._**
+2. The feature sends a push notification to the users device when a match that has been confirmed by both players is 5 minutes into the future reminding both the match, the sport and the sport partner's name. **_Juan R Diaz_**
 
-3. The feature sends a push notification to the users device when a match that has been confirmed by both players is 5 minutes into the future reminding both the match, the sport and the sport partner's name. **_Juan R Diaz_**
-
-4. The feature allows users to send claims regarding their experiences on the app. **_Juan S. Hoyos._**
+3. The feature allows users to send claims regarding their experiences on the app. **_Juan S. Hoyos._**
 
 4.  
 # Business Questions
@@ -75,18 +73,18 @@ In essence, the app's value proposition is its ability to seamlessly blend sport
 - The most frequently accessed sports of the week are saved in local storage and are only queried if there is no internet connection. They are updated each time they are fetched from the internet, ensuring they reflect the most current status. **_Brian R. | ? iOS team_**
 
 ## Sprint 4
-- Pie Chart of Matches Per Sport: The count of matches for each sport will be stored in local Storage. This allows for the efficient storing and retrieving of data specific to the user's sports activities, facilitating the dynamic generation of the personalized pie chart. **_Brian R. | ? iOS team_**
-- Virtual Podium for Top Weekly Sports Partners: The details of the user's top three sports partners for the week will be separately stored. This method ensures a quick and effective loading of the podium feature, highlighting the user's most frequent sports interactions for that week. **_Brian R. | ? iOS team_**
-
-The utilization of Local Storage for both the Pie Chart of Matches Per Sport and the Virtual Podium for Top Weekly Sports Partners is vital for enhancing the app's performance and user experience. By storing match counts and details of the top sports partners locally, the app ensures efficient data retrieval and processing. This approach is key for the dynamic generation of the personalized pie chart and the swift loading of the virtual podium feature. It allows for an immediate, real-time display of user-specific data, which is crucial in keeping the user engaged and providing a seamless interaction with the app's features.
+-Pending!!
 
 # Multi-Threading Strategies
 ## Sprint 3
 ### Flutter
 All our backend calls are based on async, utilizing the repository design pattern to ensure that all interactions with the server are asynchronous. This approach, combined with async-await usage for certain calendar-related operations in Flutter, guarantees that our application remains responsive and efficient. The asynchronous programming libraries adeptly manage threading and task scheduling without overwhelming the main thread, keeping the UI fluid and responsive. 
+### iOS
+?
 ## Sprint 4
 ### Flutter
-In Flutter, multithreading enhances both the Pie Chart and Virtual Podium features. For the Pie Chart, which displays matches per sport, background processing of match data ensures the UI remains responsive. The Virtual Podium, showcasing the week's top sports partners, similarly benefits from multithreading to handle data computations separately, keeping the interface smooth. This approach allows both features to efficiently manage data-intensive operations without compromising the user experience, ensuring quick, responsive updates to these visually engaging elements of the app. **_Brian R. | ? iOS team_**
+
+In Flutter, the use of multithreading significantly enhances the functionality of the Bar Chart, particularly in displaying matches per sport. By processing match data in the background, it ensures that the user interface remains responsive. This allows the Bar Chart to efficiently handle data-intensive operations without compromising the user experience. Thanks to multithreading, the Bar Chart updates swiftly and smoothly, emerging as a visually engaging element in the app. It is capable of processing and displaying complex data without impacting performance, with the added advantage of updating every 15 seconds in the background. **_Brian R_**
 
 # Caching Strategies
 ## Sprint 3
