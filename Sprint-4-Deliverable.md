@@ -197,6 +197,8 @@ Additionally, an optimization strategy includes Avoiding Unnecessary State Updat
 
 - Virtual Podium for Top Weekly Sports Partners: Similarly, this feature will access data from Local Storage in offline mode. An "Offline" message will also be displayed in the top right corner, alerting the user that the information is based on the most recent online data. _**Brian R. | ? iOS team**_
 
+- Claims view: When there is no connection, no claims are shown and the user is prevented from writing and sending any new claims until the connectivity is restored.
+
 # Local Storage Strategies
 
 ## Sprint 3
