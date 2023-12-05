@@ -267,6 +267,9 @@ In summary, the group's optimizations led to a considerable decrease in CPU proc
 - When there's a loss of internet connection, a SnackBar notification will appear, displaying a message such as "Internet connection lost. Please check your connection." _**Brian R. | Diego A. Tovar iOS team**_
 
 - The 'Preferred Match' feature will indicate a lack of internet connectivity with a message like "No internet connection available." _**Brian R. | ? iOS team**_
+
+- When there's no internet connection the user won't be able to access the view to edit a profile. On the other hand, if they are already in the view and internet connection is lost, then the request won't be sent and textbox won't be restarted. **_Jesus J._**
+
 ## Sprint 4
 
 - Pie Chart of Matches Per Sport: When offline, the app will display this data from Local Storage. To indicate the offline status, an "Offline" indicator will appear in the top right corner, beneath the user's name. This ensures users are aware they are viewing stored data and not real-time updates. _**Brian R. | ? iOS team**_
@@ -281,6 +284,8 @@ In summary, the group's optimizations led to a considerable decrease in CPU proc
 - The currently-logged-user's information will be stored locally in order to persist this information between views and in the case of a connection loss. **_Brian R. | ? iOS team_**
 
 - The most frequently accessed sports of the week are saved in local storage and are only queried if there is no internet connection. They are updated each time they are fetched from the internet, ensuring they reflect the most current status. **_Brian R. | ? iOS team_**
+
+- All matches are saved locally when fetched from network, then if there's no internet connection then matches will be obtained from local SharedPreferences and they will be seen in the app. **_Jesus J._**
 
 ## Sprint 4
 -Pending!!
