@@ -376,7 +376,7 @@ In Flutter, the use of multithreading significantly enhances the functionality o
 ## Sprint 3
 We've incorporated a caching system to retain static images utilized within the application, including icons and logos. These cached images remain constant and do not undergo changes over time. In the event of cache clearance, the same images are reloaded. To ensure the seamless restoration of images after cache clearance, we've implemented a scheduled job to monitor the cache and perform image restoration as needed.
 ## Sprint 4
-
+The notifications system uses caching for storing information required for immediate communication.
 
 # Views
 ## Sprint 4
