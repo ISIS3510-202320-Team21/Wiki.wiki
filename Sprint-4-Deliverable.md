@@ -299,6 +299,9 @@ After implementing several micro-optimizations, including the proper disposal of
 - What sports are being booked the most in the most expensive/luxurious courts in the city? _**Brian R.**_
 - Is there a most popular court in the city? _**Juan S. Hoyos.**_
 
+### Type 5
+- Is there any feature that is making the app crash or causes it to be extremely slow? _**Javier A. Ramírez.**_
+
 ## Sprint 2
 ### Type 2
 - Are the users mostly of the University of Los Andes? **_Brian R._**
@@ -308,6 +311,8 @@ After implementing several micro-optimizations, including the proper disposal of
 
 ### Type 4
 - Are there peak hours when the courts are more popular? **_Juan R Diaz_**
+- Is there a most popular court in the city? _**Javier A. Ramírez.**_
+
 ## Sprint 3
 ### Type 2
 - Who is the user's most played adversary? **_Juan R Diaz_**
@@ -317,6 +322,9 @@ After implementing several micro-optimizations, including the proper disposal of
 ### Type 4
 - What is the most common weather condition on the courts when users make a reservation? **_Juan S. Hoyos._**
 - Which court has provided the best experience in matches? **_Jesus J._**
+### Type 5
+- How many matches does the user book weekly on average? _**Javier A. Ramírez.**_
+
 ## Sprint 4
 ### Type 2
 - What patterns of user interaction with removed matches can inform about feature preferences for future app updates? _**Brian R.**_
@@ -326,6 +334,7 @@ After implementing several micro-optimizations, including the proper disposal of
 
 ### Type 2 & 3
 - What percentage of claims are positive about the app? _**Diego A. Tovar**_
+- What percentage of claims are reporting bugs in the app? _**Javier A. Ramírez**_
 
 # Eventual connectivity strategies
 ## Sprint 3
