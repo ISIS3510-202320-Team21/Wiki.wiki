@@ -339,9 +339,9 @@ After implementing several micro-optimizations, including the proper disposal of
 
 ## Sprint 4
 
-- Pie Chart of Matches Per Sport: When offline, the app will display this data from Local Storage. To indicate the offline status, an "Offline" indicator will appear in the top right corner, beneath the user's name. This ensures users are aware they are viewing stored data and not real-time updates. _**Brian R. | ? iOS team**_
+- Pie Chart of Matches Per Sport: When offline, the app will display this data from Local Storage. To indicate the offline status, an "Offline" indicator will appear in the top right corner, beneath the user's name. This ensures users are aware they are viewing stored data and not real-time updates. _**Brian R. | Javier A. Ramírez**_
 
-- Virtual Podium for Top Weekly Sports Partners: Similarly, this feature will access data from Local Storage in offline mode. An "Offline" message will also be displayed in the top right corner, alerting the user that the information is based on the most recent online data. _**Brian R. | ? iOS team**_
+- Virtual Podium for Top Weekly Sports Partners: Similarly, this feature will access data from Local Storage in offline mode. An "Offline" message will also be displayed in the top right corner, alerting the user that the information is based on the most recent online data. _**Brian R. | Javier A. Ramírez**_
 
 - Claims view: When there is no connection, no claims are shown and the user is prevented from writing and sending any new claims until the connectivity is restored. _** Diego A. Tovar**_
 
@@ -350,9 +350,9 @@ After implementing several micro-optimizations, including the proper disposal of
 # Local Storage Strategies
 
 ## Sprint 3
-- The currently-logged-user's information will be stored locally in order to persist this information between views and in the case of a connection loss. **_Brian R. | ? iOS team_**
+- The currently-logged-user's information will be stored locally in order to persist this information between views and in the case of a connection loss. **_Brian R. | Javier A. Ramírez_**
 
-- The most frequently accessed sports of the week are saved in local storage and are only queried if there is no internet connection. They are updated each time they are fetched from the internet, ensuring they reflect the most current status. **_Brian R. | ? iOS team_**
+- The most frequently accessed sports of the week are saved in local storage and are only queried if there is no internet connection. They are updated each time they are fetched from the internet, ensuring they reflect the most current status. **_Brian R. | Javier A. Ramírez_**
 
 - All matches are saved locally when fetched from network, then if there's no internet connection then matches will be obtained from local SharedPreferences and they will be seen in the app. **_Jesus J._**
 
@@ -376,11 +376,12 @@ In Flutter, the use of multithreading significantly enhances the functionality o
 ## Sprint 3
 We've incorporated a caching system to retain static images utilized within the application, including icons and logos. These cached images remain constant and do not undergo changes over time. In the event of cache clearance, the same images are reloaded. To ensure the seamless restoration of images after cache clearance, we've implemented a scheduled job to monitor the cache and perform image restoration as needed.
 ## Sprint 4
-The notifications system uses caching for storing information required for immediate communication.
+
 
 # Views
 ## Sprint 4
 - Claims View iOS _**Diego A. Tovar**_
+- Analytics View iOS _**Javier A. Ramírez**_
 - Statistics View Flutter _**Brian Rivera**_
 - Weather Extended View Flutter **_Jesus J._**
 - Claims view Flutter _**Juan S. Hoyos**_
