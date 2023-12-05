@@ -331,7 +331,7 @@ After implementing several micro-optimizations, including the proper disposal of
 ## Sprint 3
 - When there's a loss of internet connection, a SnackBar notification will appear, displaying a message such as "Internet connection lost. Please check your connection." _**Brian R. | Diego A. Tovar iOS team**_
 
-- The 'Preferred Match' feature will indicate a lack of internet connectivity with a message like "No internet connection available." _**Brian R. | ? iOS team**_
+- The 'Preferred Match' feature will indicate a lack of internet connectivity with a message like "No internet connection available." _**Brian R. | Javier A. Ramírez**_
 
 - When there's no internet connection the user won't be able to access the view to edit a profile. On the other hand, if they are already in the view and internet connection is lost, then the request won't be sent and textbox won't be restarted. **_Jesus J._**
 
