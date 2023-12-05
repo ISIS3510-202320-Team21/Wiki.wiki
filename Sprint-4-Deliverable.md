@@ -262,8 +262,6 @@ There are some lines of code that could be optimized in order to improve the app
 #### Conclusions:
 After implementing several micro-optimizations, including the proper disposal of the connectivity listener, removal of the _loadWeatherData() call from initState(), and the application of const constructors to immutable widgets, the profiling results exhibit a noticeable improvement. The app's startup time shows a reduced number of build operations, and initial content paint occurs faster, indicating a more responsive launch phase. Additionally, the reduction of connectivity checks streamlines the initialization process, preventing redundant operations. These enhancements contribute to a smoother user experience, as evidenced by the performance gains in the profiling timeline. Ongoing attention to such details can further refine app performance and efficiency.
 
-## iOS
-
 ## Sprint 2
 1. Login and Signup. _**Brian R | Javier Ramirez**_
 2. Creation of matches. _**Brian R | Juan R. Diaz*_
