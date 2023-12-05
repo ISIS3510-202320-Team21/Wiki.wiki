@@ -30,6 +30,10 @@ The user data is stored in a shared class called Global parameters to manage the
 
 ##### After:
 <img width="729" alt="Screenshot 2023-12-04 at 10 43 59 PM" src="https://github.com/ISIS3510-202320-Team21/Wiki/assets/11788147/1163cda0-1aef-4968-8734-561013406d5e">
+
+### SignUp View
+Colors were constantly created to supply for the GUI needs. With this micro optimization, only one variable was used to store the color and reuse it. In this way we reduced the amount of memory being allocated for this functionality.
+
 ## Flutter
 
 ### Login and Logout
