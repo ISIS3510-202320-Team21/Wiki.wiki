@@ -234,6 +234,7 @@ In summary, the group's optimizations led to a considerable decrease in CPU proc
 - Are the users mostly of the University of Los Andes? **_Brian R._**
 - What is the user’s favorite sport? _**Juan S. Hoyos.**_
 - Are the users mostly of the University of Los Andes? **_Diego A. Tovar_**
+- Is there a court that the users visit the most? **_Jesus J._**
 
 ### Type 4
 - Are there peak hours when the courts are more popular? **_Juan R Diaz_**
@@ -245,6 +246,7 @@ In summary, the group's optimizations led to a considerable decrease in CPU proc
 - What are the most inquired sports during the week? **_Brian R._**
 ### Type 4
 - What is the most common weather condition on the courts when users make a reservation? **_Juan S. Hoyos._**
+- Which court has provided the best experience in matches? **_Jesus J._**
 ## Sprint 4
 ### Type 2
 - What patterns of user interaction with removed matches can inform about feature preferences for future app updates? _**Brian R.**_
