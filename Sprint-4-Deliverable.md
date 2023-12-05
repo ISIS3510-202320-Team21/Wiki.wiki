@@ -219,7 +219,7 @@ In summary, the group's optimizations led to a considerable decrease in CPU proc
 
 4. Claims view allows to check various users experience in the app (iOS). **_Diego A. Tovar_**
 
-5. New view will allow users to create matches depending on how weather is looking.
+5. New view will allow users to create matches depending on how weather is looking. **_Jesus J._**
 
 # Business Questions
 ## Sprint 1
