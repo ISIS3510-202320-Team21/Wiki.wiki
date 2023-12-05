@@ -19,7 +19,7 @@
    - ### [Sprint 2 Deliverable](Sprint-2-Deliverable)
 ## 3. Sprint 3
  - ### [Sprint 3 Deliverable](Sprint-3-Deliverable)
-## 3. Sprint 4
+## 4. Sprint 4
  - ### [Sprint 4 Deliverable](Sprint-4-Deliverable)
 
 # Code repositories
