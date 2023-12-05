@@ -34,6 +34,12 @@ Logout:
 ![image](https://github.com/ISIS3510-202320-Team21/Wiki/assets/69652100/ee9ee3ee-cc22-44af-968a-dbc50e07d3cc)
 
 ##### After:
+Login:
+
+![image](https://github.com/ISIS3510-202320-Team21/Wiki/assets/69652100/a6338c77-11de-45e0-a156-20f368785443)
+
+Logout:
+![image](https://github.com/ISIS3510-202320-Team21/Wiki/assets/69652100/91cec594-8e4d-4b34-a250-9816e73f9fec)
 
 #### CPU:
 
@@ -48,6 +54,15 @@ Logout:
 ![image](https://github.com/ISIS3510-202320-Team21/Wiki/assets/69652100/beb8dbef-c8f6-426e-97a8-c933ee743dc0)
 
 ##### After:
+
+Login:
+
+![image](https://github.com/ISIS3510-202320-Team21/Wiki/assets/69652100/b60624e2-2e42-4231-b5d0-176dcfefc466)
+
+Logout:
+
+![image](https://github.com/ISIS3510-202320-Team21/Wiki/assets/69652100/60cfa2e0-d827-43bb-a3df-348264c96d2a)
+
 
 #### Conclusions:
 
@@ -65,6 +80,7 @@ A micro-optimization can be applied to the way the initState method loads the da
 ![image](https://github.com/ISIS3510-202320-Team21/Wiki/assets/69652100/c53e344b-65a4-4eb2-9eed-3ea7472a2eeb)
 
 ##### After:
+![image](https://github.com/ISIS3510-202320-Team21/Wiki/assets/69652100/24baa591-582d-4c66-b536-871e6263cdb1)
 
 #### CPU:
 
@@ -72,6 +88,7 @@ A micro-optimization can be applied to the way the initState method loads the da
 ##### Before:
 ![image](https://github.com/ISIS3510-202320-Team21/Wiki/assets/69652100/cc6bc987-cf66-4276-a7f0-1edff75dce12)
 ##### After:
+![image](https://github.com/ISIS3510-202320-Team21/Wiki/assets/69652100/ef24f2c8-723f-452d-be96-e82589b393ea)
 
 #### Conclusions:
 
