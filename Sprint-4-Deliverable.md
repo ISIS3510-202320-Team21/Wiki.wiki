@@ -345,7 +345,7 @@ After implementing several micro-optimizations, including the proper disposal of
 
 - Claims view: When there is no connection, no claims are shown and the user is prevented from writing and sending any new claims until the connectivity is restored. _** Diego A. Tovar**_
 
-- Claims view flutter: When there is no connection, so the user can't send any claim. _** Juan S. Hoyos**_
+- Claims view flutter: When there is no connection, so the user can't send any claim. _**Juan S. Hoyos**_
 
 # Local Storage Strategies
 
@@ -359,7 +359,7 @@ After implementing several micro-optimizations, including the proper disposal of
 - The user's profile pictures are saved in local storage once they took the picture and are updated when they took it again. **_Juan S. Hoyos._**
 
 ## Sprint 4
--Pending!!
+- The claims are going to be saved on local storage in order to load faster their claims and don't depend on the network. **_Juan S. Hoyos._**
 
 # Multi-Threading Strategies
 ## Sprint 3
