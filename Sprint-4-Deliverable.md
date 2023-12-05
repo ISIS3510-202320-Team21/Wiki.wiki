@@ -395,3 +395,8 @@ We've incorporated a caching system to retain static images utilized within the 
 - Weather Extended View Flutter **_Jesus J._**
 - Claims view Flutter _**Juan S. Hoyos**_
 - Notifications View Extended _**Juan R. Diaz**_
+
+
+# Ethics Video
+## Link
+_https://youtu.be/vxpZUVt8WBk_
