@@ -24,27 +24,6 @@ The user data is stored in a shared class called Global parameters to manage the
 <img width="729" alt="Screenshot 2023-12-04 at 10 47 53 PM" src="https://github.com/ISIS3510-202320-Team21/Wiki/assets/11788147/83e06fbc-8891-4792-b419-cbe97e2567b8">
 
 
-#### CPU:
-##### Before:
-<img width="729" alt="Screenshot 2023-12-04 at 10 44 39 PM" src="https://github.com/ISIS3510-202320-Team21/Wiki/assets/11788147/cd9d62ef-7482-4d80-b8c8-c7e19d322f9a">
-
-##### After:
-<img width="729" alt="Screenshot 2023-12-04 at 10 43 59 PM" src="https://github.com/ISIS3510-202320-Team21/Wiki/assets/11788147/7ea208fe-0a6b-44af-87df-65ee47cb7a05">
-
-### SignUp View
-
-A Color variable was continuously used to set colors on the GUI. We simplified the code to allocate for only one variable and effectively reduced the amount of memory used by the app in the signUp view.
-
-#### _Code_:
-![PHOTO-2023-12-04-22-45-22](https://github.com/ISIS3510-202320-Team21/Wiki/assets/11788147/7148bdf8-65ca-433f-b350-77798c2fc41d)
-
-#### Allocation:
-##### Before:
-<img width="770" alt="Screenshot 2023-12-04 at 10 58 13 PM" src="https://github.com/ISIS3510-202320-Team21/Wiki/assets/11788147/fbb7c49a-aed7-4057-9d01-3a47d5bb17f5">
-
-##### After:
-<img width="770" alt="Screenshot 2023-12-04 at 10 59 45 PM" src="https://github.com/ISIS3510-202320-Team21/Wiki/assets/11788147/002824a0-1a78-4ae6-8c5a-45d8f21de24c">
-
 ## Flutter
 
 ### Login and Logout
@@ -342,6 +321,8 @@ After implementing several micro-optimizations, including the proper disposal of
 
 - When there's no internet connection the user won't be able to access the view to edit a profile. On the other hand, if they are already in the view and internet connection is lost, then the request won't be sent and textbox won't be restarted. **_Jesus J._**
 
+- When there's no internet connection the user won't be able to see the current weather because it could be outdated. Once they reconnect to the network, they will see again their weather. **_Juan S. Hoyos._**
+
 ## Sprint 4
 
 - Pie Chart of Matches Per Sport: When offline, the app will display this data from Local Storage. To indicate the offline status, an "Offline" indicator will appear in the top right corner, beneath the user's name. This ensures users are aware they are viewing stored data and not real-time updates. _**Brian R. | ? iOS team**_
@@ -349,6 +330,8 @@ After implementing several micro-optimizations, including the proper disposal of
 - Virtual Podium for Top Weekly Sports Partners: Similarly, this feature will access data from Local Storage in offline mode. An "Offline" message will also be displayed in the top right corner, alerting the user that the information is based on the most recent online data. _**Brian R. | ? iOS team**_
 
 - Claims view: When there is no connection, no claims are shown and the user is prevented from writing and sending any new claims until the connectivity is restored. _** Diego A. Tovar**_
+
+- Claims view flutter: When there is no connection, so the user can't send any claim. _** Juan S. Hoyos**_
 
 # Local Storage Strategies
 
@@ -358,6 +341,8 @@ After implementing several micro-optimizations, including the proper disposal of
 - The most frequently accessed sports of the week are saved in local storage and are only queried if there is no internet connection. They are updated each time they are fetched from the internet, ensuring they reflect the most current status. **_Brian R. | ? iOS team_**
 
 - All matches are saved locally when fetched from network, then if there's no internet connection then matches will be obtained from local SharedPreferences and they will be seen in the app. **_Jesus J._**
+
+- The user's profile pictures are saved in local storage once they took the picture and are updated when they took it again. **_Juan S. Hoyos._**
 
 ## Sprint 4
 -Pending!!
@@ -384,3 +369,4 @@ We've incorporated a caching system to retain static images utilized within the 
 - Claims View iOS _**Diego A. Tovar**_
 - Statistics View Flutter _**Brian Rivera**_
 - Weather Extended View Flutter **_Jesus J._**
+- Claims view Flutter _**Juan S. Hoyos**_
