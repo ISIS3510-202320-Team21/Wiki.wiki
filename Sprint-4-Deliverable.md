@@ -44,6 +44,8 @@ Colors were constantly created to supply for the GUI needs. With this micro opti
 ##### After:
 <img width="770" alt="Screenshot 2023-12-04 at 10 59 45 PM" src="https://github.com/ISIS3510-202320-Team21/Wiki/assets/11788147/2e10a48c-3178-44de-9b13-f386c4bbea17">
 
+#### Conclusions:
+Multi-threading strategies allow for a more efficient CPU usage in the app. Particularly, even small percentage reductions can have positive impacts on the performance if we wish to maintain a certain threshold. In addition, smart variable handling proved to effectively reduce the amount of memory being allocated for the same scenario.
 
 ## Flutter
 
