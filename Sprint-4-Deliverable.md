@@ -23,7 +23,13 @@ The user data is stored in a shared class called Global parameters to manage the
 ##### After:
 <img width="729" alt="Screenshot 2023-12-04 at 10 47 53 PM" src="https://github.com/ISIS3510-202320-Team21/Wiki/assets/11788147/83e06fbc-8891-4792-b419-cbe97e2567b8">
 
+#### CPU:
 
+##### Before:
+<img width="729" alt="Screenshot 2023-12-04 at 10 44 39 PM" src="https://github.com/ISIS3510-202320-Team21/Wiki/assets/11788147/821d9716-2b71-45ee-aab9-741cf605cdfa">
+
+##### After:
+<img width="729" alt="Screenshot 2023-12-04 at 10 43 59 PM" src="https://github.com/ISIS3510-202320-Team21/Wiki/assets/11788147/1163cda0-1aef-4968-8734-561013406d5e">
 ## Flutter
 
 ### Login and Logout
@@ -36,14 +42,6 @@ There are multiple instances where Theme.of(context) is called to access various
 ![MicroOptimizationBefore](https://github.com/ISIS3510-202320-Team21/Wiki/assets/69652100/10d12eb9-27ae-4ac6-b62a-ffc84ca2b420)
 ##### After:
 ![MicroOptimization](https://github.com/ISIS3510-202320-Team21/Wiki/assets/69652100/28fd8028-0434-4286-9740-f1935b16aa87)
-
-#### CPU:
-
-##### Before:
-<img width="729" alt="Screenshot 2023-12-04 at 10 44 39 PM" src="https://github.com/ISIS3510-202320-Team21/Wiki/assets/11788147/821d9716-2b71-45ee-aab9-741cf605cdfa">
-
-##### After:
-<img width="729" alt="Screenshot 2023-12-04 at 10 43 59 PM" src="https://github.com/ISIS3510-202320-Team21/Wiki/assets/11788147/1163cda0-1aef-4968-8734-561013406d5e">
 
 
 #### Memory:
