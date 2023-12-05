@@ -262,4 +262,4 @@ We've incorporated a caching system to retain static images utilized within the 
 # Views
 ## Sprint 4
 - Claims View iOS _**Diego A. Tovar**_
-- Statistics View iOS _**Diego A. Tovar**_
+- Statistics View iOS _**Brian Rivera**_
