@@ -249,18 +249,18 @@ After implementing several micro-optimizations, including the proper disposal of
 
 ## iOS
 
-# Features
 ## Sprint 2
-1. Login and Signup. _**Brian R | ? iOS team**_
-2. Creation of matches. _**Brian R | ? iOS team**_
-3. Show user's local weather. _**Juan S. Hoyos | ? iOS team**_
-4. Landing page. _**Juan S. Hoyos | ? iOS team**_
+1. Login and Signup. _**Brian R | Javier Ramirez**_
+2. Creation of matches. _**Brian R | Juan R. Diaz*_
+3. Show user's local weather. _**Juan S. Hoyos | Juan R. Diaz*_
+4. Landing page. _**Juan S. Hoyos | Javier Ramirez*_
 5. Profile page - Photo functionality. _**Jesus J. | Diego A. Tovar**_
 ## Sprint 3
 1. Prediction of what sport the users would likely to play in the next few days. **_Brian R._**
 2. Calculate which is the favorite weather for users to reserve matches. **_Juan S. Hoyos._**
 3. General eventual connectivity NetworkMonitor (Global Notification) **_Diego A. Tovar._**
 4. Matches are saved locally when fetching from server and these are used in case there is no internet **_Jesus J._**
+5. Pictures of the different sports the app offers are cached **_Juan R. Diaz_**
 ## Sprint 4
 1. The feature displays a Bar Chart of matches per sport between two dates, visually representing each sport's popularity and encouraging diverse physical activity for balanced fitness. **_Brian R._**
 
@@ -271,6 +271,7 @@ After implementing several micro-optimizations, including the proper disposal of
 4. Claims view allows to check various users experience in the app (iOS). **_Diego A. Tovar_**
 
 5. New view will allow users to create matches depending on how weather is looking. **_Jesus J._**
+
 
 # Business Questions
 ## Sprint 1
