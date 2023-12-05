@@ -196,6 +196,33 @@ After the optimizations, there is a notable reduction in the complexity of the F
 
 In summary, the group's optimizations led to a considerable decrease in CPU processing time during the 'Load Statistics' feature operation. This is a clear indication of improved performance, with the application likely offering a smoother user experience due to the more efficient use of CPU resources.
 
+### HOME
+There are some lines of code that could be optimized in order to improve the app's performance. To do so, we analyze our code first and found that there where methods that were being called many times and that affected the code performance. Also, there where some widgets that didn't had the const value so they were being renderized too many times. Also, we found the importance to create a dispose method to keep improving the app's performance.
+
+#### _Code_:
+
+## Before
+<img width="454" alt="Screenshot 2023-12-04 at 8 37 40 PM" src="https://github.com/ISIS3510-202320-Team21/Wiki/assets/78188265/28e525a7-4546-4fc3-a96e-2a013225c59a">
+<img width="502" alt="Screenshot 2023-12-04 at 8 39 31 PM" src="https://github.com/ISIS3510-202320-Team21/Wiki/assets/78188265/cf98763a-4691-464e-98e0-d4b8c4b95354">
+
+
+## After
+<img width="443" alt="Screenshot 2023-12-04 at 8 52 00 PM" src="https://github.com/ISIS3510-202320-Team21/Wiki/assets/78188265/9430be3b-0c0e-4dc5-a561-e64a043fe0e5">
+<img width="531" alt="Screenshot 2023-12-04 at 8 39 46 PM" src="https://github.com/ISIS3510-202320-Team21/Wiki/assets/78188265/e12b2c13-4c27-40e6-8cfe-6a648761c0fe">
+
+
+
+#### CPU:
+
+##### Before:
+<img width="1337" alt="Screenshot 2023-12-01 at 6 21 45 PM" src="https://github.com/ISIS3510-202320-Team21/Wiki/assets/78188265/3518a585-d1f6-4cb2-8d33-9712823caca2">
+
+##### After:
+<img width="1530" alt="Screenshot 2023-12-04 at 9 03 10 PM" src="https://github.com/ISIS3510-202320-Team21/Wiki/assets/78188265/6637de36-d393-4dc2-b49f-57ed961cab96">
+
+#### Conclusions:
+After implementing several micro-optimizations, including the proper disposal of the connectivity listener, removal of the _loadWeatherData() call from initState(), and the application of const constructors to immutable widgets, the profiling results exhibit a noticeable improvement. The app's startup time shows a reduced number of build operations, and initial content paint occurs faster, indicating a more responsive launch phase. Additionally, the reduction of connectivity checks streamlines the initialization process, preventing redundant operations. These enhancements contribute to a smoother user experience, as evidenced by the performance gains in the profiling timeline. Ongoing attention to such details can further refine app performance and efficiency.
+
 ## iOS
 
 # Features
