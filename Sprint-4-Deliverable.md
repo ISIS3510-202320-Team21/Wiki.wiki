@@ -19,6 +19,7 @@ The user data is stored in a shared class called Global parameters to manage the
 
 ##### Before:
 <img width="729" alt="Screenshot 2023-12-04 at 10 38 44 PM" src="https://github.com/ISIS3510-202320-Team21/Wiki/assets/11788147/d4bb2b6d-3e3f-4736-a42a-1b0eb392fcf9">
+
 ##### After:
 <img width="729" alt="Screenshot 2023-12-04 at 10 47 53 PM" src="https://github.com/ISIS3510-202320-Team21/Wiki/assets/11788147/83e06fbc-8891-4792-b419-cbe97e2567b8">
 
