@@ -371,3 +371,4 @@ We've incorporated a caching system to retain static images utilized within the 
 - Statistics View Flutter _**Brian Rivera**_
 - Weather Extended View Flutter **_Jesus J._**
 - Claims view Flutter _**Juan S. Hoyos**_
+- Notifications View Extended _**Juan R. Diaz**_
