@@ -221,6 +221,7 @@ In summary, the group's optimizations led to a considerable decrease in CPU proc
 ## Sprint 1
 ### Type 2
 - How often does the user uses the app in a week? **_Juan R Diaz_**
+- What is the user’s favorite sport? **_Jesus J._**
 
 ### Type 3
 - Which functionalities are being used the least? **_Diego A. Tovar_**
