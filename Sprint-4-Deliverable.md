@@ -84,10 +84,12 @@ A micro-optimization can be applied to the way the initState method loads the da
 
 #### CPU:
 
-
 ##### Before:
+
 ![image](https://github.com/ISIS3510-202320-Team21/Wiki/assets/69652100/cc6bc987-cf66-4276-a7f0-1edff75dce12)
+
 ##### After:
+
 ![image](https://github.com/ISIS3510-202320-Team21/Wiki/assets/69652100/ef24f2c8-723f-452d-be96-e82589b393ea)
 
 #### Conclusions:
@@ -99,22 +101,30 @@ In the code, I noticed a subscription to connectivity changes using Connectivity
 This optimization is crucial as it helps ensure the efficient use of device resources and prevents performance or stability issues related to memory leaks. In Flutter apps, especially those handling complex states and data, I believe that careful resource management is key for optimal performance.
 
 #### _Code_:
+
 ## After (There was nothing before)
+
 ![MicroOptimizationAfter](https://github.com/ISIS3510-202320-Team21/Wiki/assets/69652100/5f2a60f3-f8eb-4f50-a2bc-ba264e0e05f6)
 
 #### Memory:
 
 ##### Before:
+
 ![image](https://github.com/ISIS3510-202320-Team21/Wiki/assets/69652100/390ab891-3390-4141-97ca-58598a2e6bdb)
 
 ##### After:
 
+![image](https://github.com/ISIS3510-202320-Team21/Wiki/assets/69652100/782a9c1c-dd19-44d5-8401-c82507cb09c0)
+
 #### CPU:
 
 ##### Before:
+
 ![image](https://github.com/ISIS3510-202320-Team21/Wiki/assets/69652100/8e7729e8-f10d-4e8b-8dab-9c85d94a40f9)
 
 ##### After:
+
+![image](https://github.com/ISIS3510-202320-Team21/Wiki/assets/69652100/dad7e95a-f183-4ab6-95f3-812f5adabda7)
 
 #### Conclusions:
 
@@ -135,6 +145,7 @@ Additionally, an optimization strategy includes Avoiding Unnecessary State Updat
 ![image](https://github.com/ISIS3510-202320-Team21/Wiki/assets/69652100/cd92d991-4971-4122-87a2-5055fc0aa710)
 
 ##### After:
+![image](https://github.com/ISIS3510-202320-Team21/Wiki/assets/69652100/15970e0b-56ea-4b0b-87bd-77dffa4cfa3f)
 
 #### CPU:
 
@@ -142,9 +153,14 @@ Additionally, an optimization strategy includes Avoiding Unnecessary State Updat
 ![image](https://github.com/ISIS3510-202320-Team21/Wiki/assets/69652100/00b0e77c-af30-4f55-863e-805fb8944c4c)
 
 ##### After:
+![image](https://github.com/ISIS3510-202320-Team21/Wiki/assets/69652100/7e7507cf-43cd-467a-af71-7f51784551d8)
 
 #### Conclusions:
 
+Improvements in memory management post-optimization are evident. The login process graph indicates a reduction in memory usage, suggesting a lower amount of memory allocation and potentially fewer garbage collection (GC) events, which is beneficial for performance. Similarly, the logout process optimizations have resulted in decreased and more stable memory utilization, hinting at more efficient and consistent memory release. In essence, the applied micro-optimizations have enhanced memory efficiency for both processes, contributing to a smoother and more effective application performance. These findings underscore the effectiveness of the optimization strategy in resource management within a Flutter application.
+
+
+The CPU Flame Chart comparisons before and after optimizations indicate a substantial performance improvement. Before optimization, the CPU profile exhibits longer and more frequent high-intensity processing spikes, indicative of heavy computation or rendering tasks. Post-optimization, these spikes are markedly reduced, showing a shorter duration of intensive CPU usage. This implies that concurrent operations, potentially due to better state management or reduced redundant rendering, are more effectively managed. The reduced peak width in the post-optimization chart suggests that frame rendering and associated computations are completing more rapidly, leading to an overall reduction in CPU workload. This is demonstrative of a more performant and resource-efficient application, likely contributing to a smoother user experience
 ## iOS
 
 # Features
