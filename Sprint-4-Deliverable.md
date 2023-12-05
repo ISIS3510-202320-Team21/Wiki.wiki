@@ -65,7 +65,9 @@ Logout:
 
 
 #### Conclusions:
+Improvements in memory management post-optimization are evident. The login process graph indicates a reduction in memory usage, suggesting a lower amount of memory allocation and potentially fewer garbage collection (GC) events, which is beneficial for performance. Similarly, the logout process optimizations have resulted in decreased and more stable memory utilization, hinting at more efficient and consistent memory release. In essence, the applied micro-optimizations have enhanced memory efficiency for both processes, contributing to a smoother and more effective application performance. These findings underscore the effectiveness of the optimization strategy in resource management within a Flutter application.
 
+The CPU Flame Chart comparisons before and after optimizations indicate a substantial performance improvement. Before optimization, the CPU profile exhibits longer and more frequent high-intensity processing spikes, indicative of heavy computation or rendering tasks. Post-optimization, these spikes are markedly reduced, showing a shorter duration of intensive CPU usage. This implies that concurrent operations, potentially due to better state management or reduced redundant rendering, are more effectively managed. The reduced peak width in the post-optimization chart suggests that frame rendering and associated computations are completing more rapidly, leading to an overall reduction in CPU workload. This is demonstrative of a more performant and resource-efficient application, likely contributing to a smoother user experience
 ### Signup
 
 A micro-optimization can be applied to the way the initState method loads the data for roles, universities, and genders. Currently, the initState method is dispatching three separate events to the FetchBloc to load each data type individually. This approach can be optimized by combining these data fetches into a single event, thereby reducing the number of state changes and potentially streamlining the data loading process.
@@ -93,6 +95,17 @@ A micro-optimization can be applied to the way the initState method loads the da
 ![image](https://github.com/ISIS3510-202320-Team21/Wiki/assets/69652100/ef24f2c8-723f-452d-be96-e82589b393ea)
 
 #### Conclusions:
+
+The memory charts we're looking at show a positive impact on the memory management of the Flutter application, particularly during the signup process. Initially, the application displayed higher memory allocation with noticeable peaks. This was likely due to the initState method triggering three separate events to load data for roles, universities, and genders, leading to increased memory usage and a higher number of garbage collection (GC) events, as seen in the purple triangles on the "before" chart.
+
+After optimizing the process by consolidating data fetching into a single event, the "after" chart reveals a more stable and lower memory allocation pattern. The smoother line and reduced peaks indicate a more efficient memory usage. Furthermore, the decrease in GC events suggests that the application experiences less memory pressure, contributing to a smoother performance.
+
+The "before" optimization Flame Chart clearly indicated a substantial amount of function calls and processing activity, as evidenced by the dense and tall stack frames. These were signs of multiple, possibly redundant, operations taking place during the rendering of frames, which could result in inefficiencies and longer processing times.
+
+After applying the optimizations, the "after" Flame Chart revealed a streamlined profile with fewer and shorter stack frames. This suggested a reduction in function calls and a more efficient execution path. The simplified stacks pointed to a reduction in the complexity of the rendering process and a decrease in the execution time of functions.
+
+The profiling session's duration also appeared to be reduced in the "after" chart, demonstrating that frames were being processed more quickly. This improvement would likely translate to a more responsive and fluid user interface, with reduced lag and smoother animations.
+
 
 ### Create Match
 
@@ -127,6 +140,16 @@ This optimization is crucial as it helps ensure the efficient use of device reso
 ![image](https://github.com/ISIS3510-202320-Team21/Wiki/assets/69652100/dad7e95a-f183-4ab6-95f3-812f5adabda7)
 
 #### Conclusions:
+The memory charts reflect the impact of optimizations made during the creation of a match in a Flutter application. Initially, the application displayed memory usage with several peaks, which likely stemmed from multiple initState method events. The "before" chart shows these peaks along with frequent garbage collection (GC) events, indicated by the purple triangles, suggesting that the application was dealing with a significant amount of memory allocation and deallocation.
+
+After refining the process by managing state and subscriptions more effectively, particularly by ensuring the cancellation of subscriptions in the dispose method, the "after" chart exhibits a more uniform memory usage with fewer and lower peaks. The reduction in GC events points to more controlled memory usage, implying that fewer resources are being allocated and deallocated unnecessarily. This change indicates that the application is now utilizing device resources more efficiently and is less prone to performance issues or stability problems that could arise from memory leaks.
+
+The examination of the Flame Charts for the 'Create Match' feature in the Flutter application showed a substantial amount of processing before the optimizations. The first chart indicates a high volume of function calls, with a considerable depth of stack frames, which suggests a complex rendering process. This complexity could potentially lead to increased CPU usage and longer frame rendering times.
+
+Following the optimizations, which focused on the efficient management of state and subscriptions, the second Flame Chart exhibits a notable reduction in the complexity of stack frames. The operations are less nested, and the overall frame rendering time is reduced, as indicated by the shorter duration of the profiling session. This streamlined profile in the Flame Chart suggests that the optimizations have effectively reduced the number of function calls and execution time.
+
+Overall, the improvements made in the careful management of resources, such as handling connectivity changes and other subscriptions, have had a positive effect on the memory management of the application, as evidenced by the comparative analysis of the memory charts before and after the optimizations.
+The optimizations, particularly the careful management of subscriptions and the appropriate disposal of resources, have evidently led to a more efficient rendering process. This efficiency is crucial for performance, as it ensures that device resources are utilized judiciously, reducing the likelihood of memory leaks and improving the responsiveness of the application. The group has successfully enhanced the performance of the 'Create Match' feature, as reflected by the Flame Charts.
 
 ### Load Statistics
 
@@ -157,10 +180,22 @@ Additionally, an optimization strategy includes Avoiding Unnecessary State Updat
 
 #### Conclusions:
 
-Improvements in memory management post-optimization are evident. The login process graph indicates a reduction in memory usage, suggesting a lower amount of memory allocation and potentially fewer garbage collection (GC) events, which is beneficial for performance. Similarly, the logout process optimizations have resulted in decreased and more stable memory utilization, hinting at more efficient and consistent memory release. In essence, the applied micro-optimizations have enhanced memory efficiency for both processes, contributing to a smoother and more effective application performance. These findings underscore the effectiveness of the optimization strategy in resource management within a Flutter application.
+Reviewing the memory charts for the 'Load Statistics' feature after optimizations in StreamSubscription and Timer Management, we observe a notable improvement in memory usage. The 'before' optimization chart shows memory allocation with peaks, possibly due to multiple initState method events triggering separate streams and timers. These events can cause increased memory usage and more frequent garbage collection (GC) events, as indicated by the purple triangles.
 
+After the implementation of optimizations, the 'after' chart demonstrates a more consistent and lower pattern of memory allocation. Fewer GC events suggest that the application is now under less memory pressure, reflecting more efficient management of resources.
 
-The CPU Flame Chart comparisons before and after optimizations indicate a substantial performance improvement. Before optimization, the CPU profile exhibits longer and more frequent high-intensity processing spikes, indicative of heavy computation or rendering tasks. Post-optimization, these spikes are markedly reduced, showing a shorter duration of intensive CPU usage. This implies that concurrent operations, potentially due to better state management or reduced redundant rendering, are more effectively managed. The reduced peak width in the post-optimization chart suggests that frame rendering and associated computations are completing more rapidly, leading to an overall reduction in CPU workload. This is demonstrative of a more performant and resource-efficient application, likely contributing to a smoother user experience
+This efficiency is largely attributed to the diligent handling of the _connectivitySubscription within the dispose method, ensuring it is canceled and not left to linger, thus preventing memory leaks. Furthermore, the careful management of the _updateTimer, ensuring it is canceled when the widget is disposed of, prevents unnecessary callbacks from executing, which also contributes to preventing memory leaks.
+
+Moreover, by avoiding unnecessary state updates in the _updateConnectionStatus method, the application avoids redundant widget rebuilds, which not only preserves memory but also CPU resources. In conclusion, these optimizations in resource management have led to a leaner memory footprint and more optimal performance, as evident in the 'after' memory chart.
+
+The CPU Flame Charts for the 'Load Statistics' feature exhibit a significant transformation before and after the applied optimizations.
+
+Before the optimizations, the Flame Chart is characterized by a dense set of function calls and a high degree of nested calls, as evidenced by the tall and complex stacks. This complexity implies a substantial amount of work being done by the CPU to handle frame rendering, which can result in longer processing times and potentially less responsive UI.
+
+After the optimizations, there is a notable reduction in the complexity of the Flame Chart. The stacks are shorter and less dense, indicating fewer nested function calls and a decrease in CPU workload. This simplification is a direct result of the effective management of StreamSubscriptions and Timers, as well as the careful use of setState to avoid unnecessary widget rebuilds. The duration of the profiling session is significantly shorter, indicating faster frame processing and, consequently, a more efficient use of CPU resources.
+
+In summary, the group's optimizations led to a considerable decrease in CPU processing time during the 'Load Statistics' feature operation. This is a clear indication of improved performance, with the application likely offering a smoother user experience due to the more efficient use of CPU resources.
+
 ## iOS
 
 # Features
