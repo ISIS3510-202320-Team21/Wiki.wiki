@@ -24,6 +24,27 @@ The user data is stored in a shared class called Global parameters to manage the
 <img width="729" alt="Screenshot 2023-12-04 at 10 47 53 PM" src="https://github.com/ISIS3510-202320-Team21/Wiki/assets/11788147/83e06fbc-8891-4792-b419-cbe97e2567b8">
 
 
+#### CPU:
+##### Before:
+<img width="729" alt="Screenshot 2023-12-04 at 10 44 39 PM" src="https://github.com/ISIS3510-202320-Team21/Wiki/assets/11788147/cd9d62ef-7482-4d80-b8c8-c7e19d322f9a">
+
+##### After:
+<img width="729" alt="Screenshot 2023-12-04 at 10 43 59 PM" src="https://github.com/ISIS3510-202320-Team21/Wiki/assets/11788147/7ea208fe-0a6b-44af-87df-65ee47cb7a05">
+
+### SignUp View
+
+A Color variable was continuously used to set colors on the GUI. We simplified the code to allocate for only one variable and effectively reduced the amount of memory used by the app in the signUp view.
+
+#### _Code_:
+![PHOTO-2023-12-04-22-45-22](https://github.com/ISIS3510-202320-Team21/Wiki/assets/11788147/7148bdf8-65ca-433f-b350-77798c2fc41d)
+
+#### Allocation:
+##### Before:
+<img width="770" alt="Screenshot 2023-12-04 at 10 58 13 PM" src="https://github.com/ISIS3510-202320-Team21/Wiki/assets/11788147/fbb7c49a-aed7-4057-9d01-3a47d5bb17f5">
+
+##### After:
+<img width="770" alt="Screenshot 2023-12-04 at 10 59 45 PM" src="https://github.com/ISIS3510-202320-Team21/Wiki/assets/11788147/002824a0-1a78-4ae6-8c5a-45d8f21de24c">
+
 ## Flutter
 
 ### Login and Logout
