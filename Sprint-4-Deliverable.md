@@ -252,6 +252,7 @@ In summary, the group's optimizations led to a considerable decrease in CPU proc
 - What patterns of user interaction with removed matches can inform about feature preferences for future app updates? _**Brian R.**_
 - When was the user's last match scheduled? _**Juan R Diaz**_
 - What are the recommended weathers for playing certain sports? **_Juan S. Hoyos._**
+- How many matches have been created for each sport? **_Jesus J._**
 
 ### Type 2 & 3
 - What percentage of claims are positive about the app? _**Diego A. Tovar**_
